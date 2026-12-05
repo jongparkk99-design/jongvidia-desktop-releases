@@ -1,25 +1,25 @@
 {
-  "version": "0.6.0",
-  "file": "JONGVIDIA-0.6.0-mac-arm64.zip",
-  "size": 135455860,
-  "sha256": "2518d8a5d6c493048ec4e228fb513a88c5bfb1475baf6a4824f452794e354c45",
-  "publishedAt": "2026-12-05T20:55:35.701Z",
-  "notes": "시안: claude.ai 아티팩트 'JONGVIDIA DESKTOP UI 시안 10종' — 사용자 선택: 1번(스튜디오) 구조 + D(올리브 소프트) 팔레트\n- [x] 색: 올리브 검정 바탕 + 연한 라임 강조 (대비: 글자 15:1, 보조 글자 6.5:1 이상)\n- [x] 왼쪽 메뉴: 코드(TDY·PRJ…) 대신 아이콘 + 한글 이름, 현재 위치는 라임. 구현 예정 기능은 '준비 중인 기능' 아래로 접음\n- [x] 오늘 화면: 날짜 + \"오늘 챙길 일이 N개 있어요\" 제목, 새 프로젝트 버튼, 챙길 것을 카드로\n- [x] 글자 12→13px, 둥근 모서리, 숫자·날짜도 본문 글꼴(고정폭 글꼴 줄임), 카드 제목 대문자 제거\n- [ ] 다음: 프로젝트·다운로드·설정 화면을 같은 방향으로 다듬기 (시안 먼저)",
+  "version": "0.6.1",
+  "file": "JONGVIDIA-0.6.1-mac-arm64.zip",
+  "size": 135459531,
+  "sha256": "c035c3172b36d5c91872d4bd6e2842680cb02c410624032d9886299825227388",
+  "publishedAt": "2026-12-05T21:22:31.069Z",
+  "notes": "시안: claude.ai 아티팩트 'JONGVIDIA DESKTOP UI 시안 10종' — 사용자 선택: 1번(스튜디오) 구조 + D(올리브 소프트) 팔레트\n- [x] 색: 올리브 검정 바탕 + 연한 라임 강조 (대비: 글자 15:1, 보조 글자 6.5:1 이상)\n- [x] 왼쪽 메뉴: 코드(TDY·PRJ…) 대신 아이콘 + 한글 이름, 현재 위치는 라임. 구현 예정 기능은 '준비 중인 기능' 아래로 접음\n- [x] 오늘 화면: 날짜 + \"오늘 챙길 일이 N개 있어요\" 제목, 새 프로젝트 버튼, 챙길 것을 카드로\n- [x] 글자 12→13px, 둥근 모서리, 숫자·날짜도 본문 글꼴(고정폭 글꼴 줄임), 카드 제목 대문자 제거\n- [x] (v0.6.1 에서 아이스 블루 글래스로 교체)",
   "parts": [
     {
-      "path": "releases/v0.6.0/JONGVIDIA-0.6.0-mac-arm64.zip.part1",
+      "path": "releases/v0.6.1/JONGVIDIA-0.6.1-mac-arm64.zip.part1",
       "size": 47185920,
-      "sha256": "3be08a684190bc2f7765a955cc647a64eded4f0d9f3312313ff859ff462e89da"
+      "sha256": "b49fcbfa735d32f195e38d90c036e739bc54e43f548021bac36a2991ec7015e3"
     },
     {
-      "path": "releases/v0.6.0/JONGVIDIA-0.6.0-mac-arm64.zip.part2",
+      "path": "releases/v0.6.1/JONGVIDIA-0.6.1-mac-arm64.zip.part2",
       "size": 47185920,
-      "sha256": "ed17799921ba11ce05fa67b1c36aa5347f18d15c475d4a2303eefc81c97b7bf3"
+      "sha256": "226d1292f6894188624e2c5019676bd3fe0133f2b222ecbe2057d5d0305613a0"
     },
     {
-      "path": "releases/v0.6.0/JONGVIDIA-0.6.0-mac-arm64.zip.part3",
-      "size": 41084020,
-      "sha256": "b9d9767f2d428c28b1edeb2c4be9254ee16581feb83d7116111610920f51cdb9"
+      "path": "releases/v0.6.1/JONGVIDIA-0.6.1-mac-arm64.zip.part3",
+      "size": 41087691,
+      "sha256": "c7216b85db329e7fc050a4727b332b4402dfc24cf5de354bef2af35535225845"
     }
   ]
 }
