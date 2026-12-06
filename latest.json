@@ -1,25 +1,25 @@
 {
-  "version": "0.8.1",
-  "file": "JONGVIDIA-0.8.1-mac-arm64.zip",
-  "size": 135467369,
-  "sha256": "d275eeed9700b083d61be00974d5dd5c03ff195b04515307332537560e046446",
-  "publishedAt": "2026-12-06T15:57:56.945Z",
-  "notes": "사용자 레퍼런스(모노톤 다크 대시보드 2종)에 맞춰 시각 언어 교체. 기능·정보 구조는 그대로\n- [x] 새 기본 테마 '그래파이트 모노'(흰색 주 동작) + 기존 4종도 같은 스타일로 — 테마 5종\n- [x] 둥근 카드(14px) + 헤어라인, 가벼운 글자(500), 숫자 카드 오른쪽 아이콘 칸, 카드 안 작은 항목 카드\n- [x] 사이드바: 브랜드 상자, 선택 메뉴는 밝은 알약, 다음 촬영은 카드 + 꽉 찬 버튼\n- [x] 프로젝트: '지금 할 일' 카드, 단계 4칸 카드, 목록 선택은 알약\n- [x] E2E: 테마 5종 전환 · 저장 확인",
+  "version": "0.8.2",
+  "file": "JONGVIDIA-0.8.2-mac-arm64.zip",
+  "size": 137588638,
+  "sha256": "3f36a042c72d9dc462bdc656edbc0b4f7ef410427c263b7e371c1bae1ee7077d",
+  "publishedAt": "2026-12-06T16:46:19.677Z",
+  "notes": "시안 '그래파이트 + 더스티 핑크'에서 사용자 선택: 팔레트 D5 + 글꼴 F2\n- [x] 새 기본 테마 '스모크 & 페탈'(스모크 그래파이트 + 더스티 핑크 #EFC3CC). 업데이트 후 한 번은 모두 새 기본으로 맞춤, 다른 테마 5종은 그대로 선택 가능\n- [x] 글꼴을 앱에 포함: 영문·숫자 Geist, 한글 Pretendard (OFL 1.1, 라이선스 동봉). 전에는 Pretendard 를 지정만 하고 파일이 없어 Mac 기본 글꼴로 보였음\n- [x] E2E: 포함한 글꼴이 실제로 쓰이는지, 테마 6종 전환 · 저장 확인",
   "parts": [
     {
-      "path": "releases/v0.8.1/JONGVIDIA-0.8.1-mac-arm64.zip.part1",
+      "path": "releases/v0.8.2/JONGVIDIA-0.8.2-mac-arm64.zip.part1",
       "size": 47185920,
-      "sha256": "fe0cb71820c55e15a55316c4040f50b2aa372ce910777d97ef16298cc5afb1ee"
+      "sha256": "e7298bb1381f7a8881e715037103907eacabb814b94b5fd2ea083e00419d433a"
     },
     {
-      "path": "releases/v0.8.1/JONGVIDIA-0.8.1-mac-arm64.zip.part2",
+      "path": "releases/v0.8.2/JONGVIDIA-0.8.2-mac-arm64.zip.part2",
       "size": 47185920,
-      "sha256": "1863c328c7fc4f964a9585eba9aca2d6e805b504e56a8b6a4800fa90eab39cd7"
+      "sha256": "c2fa1c9a10a187e0bfd4ba19c42332ea05ed1c2e7b625778e5d3e6b67338854b"
     },
     {
-      "path": "releases/v0.8.1/JONGVIDIA-0.8.1-mac-arm64.zip.part3",
-      "size": 41095529,
-      "sha256": "ad50bc2a544da86cd3b56333a33471334a772ec1c7e2e97a957131dbe6c61f67"
+      "path": "releases/v0.8.2/JONGVIDIA-0.8.2-mac-arm64.zip.part3",
+      "size": 43216798,
+      "sha256": "d04c8a4da727b16f8928045fd231be419ac40a9ea918f6fa8ca07cc93f35eb03"
     }
   ]
 }
