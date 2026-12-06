@@ -1,25 +1,25 @@
 {
-  "version": "0.7.0",
-  "file": "JONGVIDIA-0.7.0-mac-arm64.zip",
-  "size": 135462549,
-  "sha256": "286ef3191fd8dc961369fcbf3b1aa921bf006ee651497a15012195042a71e451",
-  "publishedAt": "2026-12-06T15:15:28.507Z",
-  "notes": "전문 영상 작업대처럼 — 글로우·그라데이션·유리 제거, 밝기로 나눈 단색 면, 강조색은 기능에만. 기준은 docs/DESIGN_SYSTEM.md\n- [x] 디자인 토큰 교체(#0E1218 · #191F29 · #202833 · #29323F · 강조 #A8C7FA), 버튼·입력·탭·뱃지·카드 공용 상태(hover · pressed · focus · disabled, 140ms)\n- [x] 오늘: 실행 중심으로 재배치 — 오늘 할 일(지금 처리 · 곧 마감 · 수정·기타) + 항목별 바로 하는 버튼, 숫자 줄 5개(누르면 이동), 진행 중 프로젝트(다음 할 일 버튼), 다가오는 일정, 작은 수정 반영 막대\n- [x] 프로젝트: 머리에 '지금 할 일' + 주 버튼, 단계 표시(준비 PRE · 촬영 SHOOT · 후반 POST · 납품 DELIVER), 목록 행 상태 점 + 진행 막대, 선택 행 강조 막대, 빈 칸 점선 · 필수 표시, 자주 안 쓰는 정보는 '더 보기'로 접기, 완료로 바꾸기는 보조 버튼으로\n- [x] 사이드바: 작업 / 제작 / 자료 묶음, 진행 중 프로젝트 상태(급함 · 곧), 준비 중인 기능 분리, 단축키 표시\n- [x] '지금 할 일' 버튼 이름을 동작으로 (촬영 준비하기 · 샷리스트 쓰기 · 회고 작성 · 수정하기 · 편집 이어가기 · 납품하기 · 프로젝트 열기)\n- [x] macOS 메뉴의 모듈 이름 한글로",
+  "version": "0.8.0",
+  "file": "JONGVIDIA-0.8.0-mac-arm64.zip",
+  "size": 135467347,
+  "sha256": "b36e400ae7c63df9092f547fb6b00bce4fc482663ba9659dc7a7d35f4ebebd37",
+  "publishedAt": "2026-12-06T15:48:24.640Z",
+  "notes": "기능·정보 구조는 그대로, 시각 언어를 다시. 기준은 docs/DESIGN_SYSTEM.md\n- [x] 탁한 블루그레이·파스텔 제거 → 뉴트럴 블랙 + 선명한 신호색\n- [x] 테마 4종(일렉트릭 블루 · 애시드 그린 · 디지털 버밀리언 · 울트라바이올렛) — 바탕·면·선·선택 상태까지 테마별, 설정에서 누르면 바로 적용, 이 Mac 에 기억\n- [x] 오늘: 카드 제거, 2px 머리선 + 번호 인덱스 섹션, 46px 숫자 줄(hover 시 신호색 선), 36px 제목\n- [x] 타이포그래피 재설계(큰 제목 800 · 촘촘한 자간, 고정폭 영문 인덱스, 한글 라벨은 본문 글꼴), 버튼 30–42px로 키우고 주 버튼에 윗면 하이라이트 · hover 링\n- [x] 선택 상태 반전(세그먼트 흰 바탕), 배지는 얇은 테두리 라벨로, 토스트는 흰 바탕\n- [x] 프로젝트 머리: 32px 제목, NOW 줄 + 큰 주 버튼, 단계 표시를 상자 없이 막대 + 라벨로\n- [x] E2E: 테마 4종 전환 · 저장 확인",
   "parts": [
     {
-      "path": "releases/v0.7.0/JONGVIDIA-0.7.0-mac-arm64.zip.part1",
+      "path": "releases/v0.8.0/JONGVIDIA-0.8.0-mac-arm64.zip.part1",
       "size": 47185920,
-      "sha256": "456f07c7bd344638dd38237705d59152e43cb4ce4b099ecee85101929db731b1"
+      "sha256": "e6fff58438a48aeaabcf3c1f7c267afa1a1ad269cc0c8861283033b9ff6553a6"
     },
     {
-      "path": "releases/v0.7.0/JONGVIDIA-0.7.0-mac-arm64.zip.part2",
+      "path": "releases/v0.8.0/JONGVIDIA-0.8.0-mac-arm64.zip.part2",
       "size": 47185920,
-      "sha256": "c29387554d148ef22a7eaf6a3980e1a5ffa12b4793022da214b365fc21e3de1b"
+      "sha256": "3b1ab18b42efc14e0a0a620b6fd563ebe8a3b28456e763021646d705485d3987"
     },
     {
-      "path": "releases/v0.7.0/JONGVIDIA-0.7.0-mac-arm64.zip.part3",
-      "size": 41090709,
-      "sha256": "bd27b8254bbb0f7303f6635b78a86b274992272df633ddbb99549189836f5aa7"
+      "path": "releases/v0.8.0/JONGVIDIA-0.8.0-mac-arm64.zip.part3",
+      "size": 41095507,
+      "sha256": "fe27889036b0001c5a75fb565f072e1444a63556e5c0bcb943f15677717f1702"
     }
   ]
 }
