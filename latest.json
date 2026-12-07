@@ -1,25 +1,25 @@
 {
-  "version": "0.8.8",
-  "file": "JONGVIDIA-0.8.8-mac-arm64.zip",
-  "size": 138024655,
-  "sha256": "fee5ec53c8af645a58248fd782d2d1237b664a3c6895aa2fd20bd9b59e400e42",
-  "publishedAt": "2026-12-07T13:04:13.196Z",
-  "notes": "- [x] Dock 에서 잘 안 보이던 어두운 필름 아이콘 → 핑크 그라데이션 + 블랙로즈 'J' 모노그램 + 녹화 점 (시안 5종 중 1번, `build/icon-drafts/`)\n- [x] 원본 `build/icon.svg`, 빌드용 `build/icon.png`(1024)",
+  "version": "0.8.9",
+  "file": "JONGVIDIA-0.8.9-mac-arm64.zip",
+  "size": 138025490,
+  "sha256": "42ed3c9beb2a075fe48ea0aea24ed648a8c3e9e3c6ae13bff09e2729a52f61d9",
+  "publishedAt": "2026-12-07T16:52:37.992Z",
+  "notes": "- [x] 프로젝트 탭에 '메모' (버전과 회고 사이) — 한 줄씩 쌓이는 목록, 길어지면 목록만 스크롤, 새 줄이 생기면 맨 아래로\n- [x] 추가: 아래 칸에 쓰고 Enter · 여러 줄을 붙여넣으면 줄마다 따로 추가(빈 줄은 건너뜀)\n- [x] 수정: 줄을 클릭(또는 연필) → Enter 저장 / Esc 취소 · 삭제: X 를 두 번\n- [x] 데이터: `notes[] {id, text, c, u}` — 현장 기록(`memos`, 웹앱의 촬영 로그)과 섞이지 않게 새 필드. 웹앱은 이 필드를 몰라도 그대로 둠\n- [x] E2E: 추가·여러 줄 붙여넣기·수정·삭제, 재시작 후 유지, 서버 동기화 확인",
   "parts": [
     {
-      "path": "releases/v0.8.8/JONGVIDIA-0.8.8-mac-arm64.zip.part1",
+      "path": "releases/v0.8.9/JONGVIDIA-0.8.9-mac-arm64.zip.part1",
       "size": 47185920,
-      "sha256": "0a3ddbd3b4cc2f194d6a22cc7ec59c8b767ef5263ab16d14942e330a4dc60763"
+      "sha256": "3465584079ec764b20c8b842941fe5708c13378c13138b14ae932a136b63d896"
     },
     {
-      "path": "releases/v0.8.8/JONGVIDIA-0.8.8-mac-arm64.zip.part2",
+      "path": "releases/v0.8.9/JONGVIDIA-0.8.9-mac-arm64.zip.part2",
       "size": 47185920,
-      "sha256": "4dc31133ad3ff87dfed29857215122384146a62728d20d82830080c06dd6cf66"
+      "sha256": "95c53a7466879e23e3d8fd4e876062cbccbb95d85ccd771ce6f65440814e775f"
     },
     {
-      "path": "releases/v0.8.8/JONGVIDIA-0.8.8-mac-arm64.zip.part3",
-      "size": 43652815,
-      "sha256": "02d3adbbf9194055ef8630bf9706773f6e70108e11c986739740c2ddacd995bb"
+      "path": "releases/v0.8.9/JONGVIDIA-0.8.9-mac-arm64.zip.part3",
+      "size": 43653650,
+      "sha256": "a0caad04be69087cd8681b8fddda0da504b38e7b5225b3cbcd3269c9a69b342e"
     }
   ]
 }
