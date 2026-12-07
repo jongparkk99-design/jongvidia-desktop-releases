@@ -1,25 +1,25 @@
 {
-  "version": "0.8.7",
-  "file": "JONGVIDIA-0.8.7-mac-arm64.zip",
-  "size": 137603911,
-  "sha256": "739ceec6c2323fa5d32c9ef8b1ab81dcba41109f7ac59c4dbebee337f1515565",
-  "publishedAt": "2026-12-07T11:28:37.197Z",
-  "notes": "- [x] 수정 요청 받기 창에 '이름' 칸 — 비우면 'N차', 예: '내 수정사항'·'클라이언트 피드백'·'내부 검수' 빠른 선택\n- [x] 이미 있는 차수 이름 바꾸기: 차수를 고르고 '이름' 버튼, 또는 차수 버튼 더블클릭\n- [x] 이름은 차수 버튼·남은 수정 제목·빠른 입력칸·반영 내역 복사·TODAY 수정 현황·챙길 것 알림에 그대로 쓰임\n- [x] 직접 쓰기 줄도 앞의 타임코드(\"03:10 …\")를 TC 로 떼어 냄\n- [x] 데이터: `revRounds[].name` (선택 필드, 이름을 붙인 차수에만 생김) — 웹앱은 이 필드를 몰라도 그대로 'N차' 로 보여 줌\n- [x] 테스트: rdName·반영 내역 단위 테스트, E2E 로 7차를 '내 수정사항' 으로 받기 + 1차 이름 바꾸기 + 재시작 후 유지 + 서버에 이름 동기화 확인",
+  "version": "0.8.8",
+  "file": "JONGVIDIA-0.8.8-mac-arm64.zip",
+  "size": 138024655,
+  "sha256": "fee5ec53c8af645a58248fd782d2d1237b664a3c6895aa2fd20bd9b59e400e42",
+  "publishedAt": "2026-12-07T13:04:13.196Z",
+  "notes": "- [x] Dock 에서 잘 안 보이던 어두운 필름 아이콘 → 핑크 그라데이션 + 블랙로즈 'J' 모노그램 + 녹화 점 (시안 5종 중 1번, `build/icon-drafts/`)\n- [x] 원본 `build/icon.svg`, 빌드용 `build/icon.png`(1024)",
   "parts": [
     {
-      "path": "releases/v0.8.7/JONGVIDIA-0.8.7-mac-arm64.zip.part1",
+      "path": "releases/v0.8.8/JONGVIDIA-0.8.8-mac-arm64.zip.part1",
       "size": 47185920,
-      "sha256": "3dc5644592d8a3738f094e4c5651569096a0adc7947f3c0691d41f69d9a8bef5"
+      "sha256": "0a3ddbd3b4cc2f194d6a22cc7ec59c8b767ef5263ab16d14942e330a4dc60763"
     },
     {
-      "path": "releases/v0.8.7/JONGVIDIA-0.8.7-mac-arm64.zip.part2",
+      "path": "releases/v0.8.8/JONGVIDIA-0.8.8-mac-arm64.zip.part2",
       "size": 47185920,
-      "sha256": "614b999d2bff6cd2e4bd662f7704b36526c0bda6f37266a13cb3269ddc9b78f3"
+      "sha256": "4dc31133ad3ff87dfed29857215122384146a62728d20d82830080c06dd6cf66"
     },
     {
-      "path": "releases/v0.8.7/JONGVIDIA-0.8.7-mac-arm64.zip.part3",
-      "size": 43232071,
-      "sha256": "abb8b82a594c0eda158d35f5de092176e6e15c4ef6c7f1007bb26102d71592b0"
+      "path": "releases/v0.8.8/JONGVIDIA-0.8.8-mac-arm64.zip.part3",
+      "size": 43652815,
+      "sha256": "02d3adbbf9194055ef8630bf9706773f6e70108e11c986739740c2ddacd995bb"
     }
   ]
 }
