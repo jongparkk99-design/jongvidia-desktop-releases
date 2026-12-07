@@ -1,25 +1,25 @@
 {
-  "version": "0.8.6",
-  "file": "JONGVIDIA-0.8.6-mac-arm64.zip",
-  "size": 137603319,
-  "sha256": "df31d1a644d8c4cfb2958fa6d7a59b183998b62ee3de23542c5568203c3c8345",
-  "publishedAt": "2026-12-07T10:24:46.446Z",
-  "notes": "- [x] 차수 버튼 줄 끝에 '+ N차 받기' (지금 마지막 차수 다음) → 받기 창이 그 차수로 열림\n- [x] 받기 창: 원문 붙여넣기 → 줄 단위로 나누기, 또는 '직접 쓰기'(Enter 로 다음 줄, '줄 추가'). 추가 버튼에 몇 차에 몇 건인지 표시\n- [x] 빠른 입력칸에 여러 줄을 붙여넣으면 지금 보는 차수로 받기 창이 열리고 바로 나눠 보여 줌\n- [x] 차수 버튼에 받은 날짜 · 반영 수 툴팁\n- [x] E2E: 2~6차를 직접 쓰기 · 붙여넣기로 받고 서버에 차수별로 올라가는지 확인",
+  "version": "0.8.7",
+  "file": "JONGVIDIA-0.8.7-mac-arm64.zip",
+  "size": 137603911,
+  "sha256": "739ceec6c2323fa5d32c9ef8b1ab81dcba41109f7ac59c4dbebee337f1515565",
+  "publishedAt": "2026-12-07T11:28:37.197Z",
+  "notes": "- [x] 수정 요청 받기 창에 '이름' 칸 — 비우면 'N차', 예: '내 수정사항'·'클라이언트 피드백'·'내부 검수' 빠른 선택\n- [x] 이미 있는 차수 이름 바꾸기: 차수를 고르고 '이름' 버튼, 또는 차수 버튼 더블클릭\n- [x] 이름은 차수 버튼·남은 수정 제목·빠른 입력칸·반영 내역 복사·TODAY 수정 현황·챙길 것 알림에 그대로 쓰임\n- [x] 직접 쓰기 줄도 앞의 타임코드(\"03:10 …\")를 TC 로 떼어 냄\n- [x] 데이터: `revRounds[].name` (선택 필드, 이름을 붙인 차수에만 생김) — 웹앱은 이 필드를 몰라도 그대로 'N차' 로 보여 줌\n- [x] 테스트: rdName·반영 내역 단위 테스트, E2E 로 7차를 '내 수정사항' 으로 받기 + 1차 이름 바꾸기 + 재시작 후 유지 + 서버에 이름 동기화 확인",
   "parts": [
     {
-      "path": "releases/v0.8.6/JONGVIDIA-0.8.6-mac-arm64.zip.part1",
+      "path": "releases/v0.8.7/JONGVIDIA-0.8.7-mac-arm64.zip.part1",
       "size": 47185920,
-      "sha256": "88ff71ba3e4dbe87a1772f7dee09767953813ffe2801679da6e786d894cb77e1"
+      "sha256": "3dc5644592d8a3738f094e4c5651569096a0adc7947f3c0691d41f69d9a8bef5"
     },
     {
-      "path": "releases/v0.8.6/JONGVIDIA-0.8.6-mac-arm64.zip.part2",
+      "path": "releases/v0.8.7/JONGVIDIA-0.8.7-mac-arm64.zip.part2",
       "size": 47185920,
-      "sha256": "f899012683754b35320833907209fdeb48a378bc32d171bc5d2f26b0072c6013"
+      "sha256": "614b999d2bff6cd2e4bd662f7704b36526c0bda6f37266a13cb3269ddc9b78f3"
     },
     {
-      "path": "releases/v0.8.6/JONGVIDIA-0.8.6-mac-arm64.zip.part3",
-      "size": 43231479,
-      "sha256": "48894ff78be094cf76d386adca680b046704c6c644d2b5317e299d77c17c0130"
+      "path": "releases/v0.8.7/JONGVIDIA-0.8.7-mac-arm64.zip.part3",
+      "size": 43232071,
+      "sha256": "abb8b82a594c0eda158d35f5de092176e6e15c4ef6c7f1007bb26102d71592b0"
     }
   ]
 }
