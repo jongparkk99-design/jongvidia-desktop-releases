@@ -1,25 +1,25 @@
 {
-  "version": "0.8.4",
-  "file": "JONGVIDIA-0.8.4-mac-arm64.zip",
-  "size": 137600357,
-  "sha256": "59469b0e4128a05d73b0c45ef6b6faf3ea632308a7abeb711086a9352ba5a1b7",
-  "publishedAt": "2026-12-07T03:22:03.787Z",
-  "notes": "노션 페이지 아이콘처럼 프로젝트마다 아이콘을 붙여 목록에서 바로 알아보기\n- [x] 프로젝트 머리의 아이콘 칸 → 고르기 창: 이모지(약 140개, 한글·영문 필터) / 라인 아이콘(약 60개 + 9가지 색) / 무작위 / 제거\n- [x] 프로젝트 목록 · 사이드바 진행 중 프로젝트 · 오늘(할 일 · 진행 중 프로젝트)에 표시. 아이콘이 없으면 기존 상태 점, 있으면 진행 중일 때만 귀퉁이에 작은 핑크 점\n- [x] 저장은 이 Mac 의 `project_local.icon`(DB 마이그레이션 5) — 서버 · 웹앱 프로젝트 데이터는 바꾸지 않음. 다른 기기 · 웹앱에는 보이지 않음\n- [ ] 직접 올린 이미지 아이콘(Notion '업로드') — 아직 없음\n- [x] E2E: 이모지 · 라인 아이콘 고르기, 목록 · 사이드바 표시, 재시작 후 유지, 서버로 안 보냄",
+  "version": "0.8.5",
+  "file": "JONGVIDIA-0.8.5-mac-arm64.zip",
+  "size": 137602829,
+  "sha256": "2805c814c6955e2df569f59325e9bd59f121d44be0d577cb29a729447c65bfd7",
+  "publishedAt": "2026-12-07T03:31:12.384Z",
+  "notes": "- [x] 경고 머스터드 → 피치, 위험 · 완료 · 정보를 Black Rose 와 같은 명도 · 채도 띠로 (OKLCH 설계, 표는 DESIGN_SYSTEM '상태 색')\n- [x] 상태마다 fg · bg · hover · line 토큰 파생 (다른 테마도 같은 공식으로 자동 파생)\n- [x] 핑크는 행동 · 선택만: '진행 중' 태그 · 상태 점은 라벤더, '예정' · 단계 태그는 무채\n- [x] 상태 색을 줄인 곳: 수정 개수 · 남은 수정 막대 · 일정 있는 날 점 · '필수' 표시 · 수정 요청 칩 숫자 → 기본 글자색\n- [x] 위험은 ⚠ 아이콘 + 글자 (오늘 할 일 메시지, 지난 마감)\n- [x] 하드코딩된 상태 색(배지 테두리 · 경고 띠 · 오류 줄 · 토스트) 을 토큰으로",
   "parts": [
     {
-      "path": "releases/v0.8.4/JONGVIDIA-0.8.4-mac-arm64.zip.part1",
+      "path": "releases/v0.8.5/JONGVIDIA-0.8.5-mac-arm64.zip.part1",
       "size": 47185920,
-      "sha256": "3a822059dac3bce062a118cd92c5915046a643ca0dfb4bd363eafd7ee17204cc"
+      "sha256": "e58121475b851f6d5cd941f826b7224982858deda6294c92ec89061d4d20f03e"
     },
     {
-      "path": "releases/v0.8.4/JONGVIDIA-0.8.4-mac-arm64.zip.part2",
+      "path": "releases/v0.8.5/JONGVIDIA-0.8.5-mac-arm64.zip.part2",
       "size": 47185920,
-      "sha256": "ce968755b8a52941ba9180ca42025a0ca7e7216f1cf295e50b221e6b272aac95"
+      "sha256": "182263f433ee2206369046f1f6512b0f9a67af2c43ef7a9ba331f34cb90cc534"
     },
     {
-      "path": "releases/v0.8.4/JONGVIDIA-0.8.4-mac-arm64.zip.part3",
-      "size": 43228517,
-      "sha256": "87f99338251d847e01a8d117061adedfd41c9faaf54495b9152b3a9c2cefddde"
+      "path": "releases/v0.8.5/JONGVIDIA-0.8.5-mac-arm64.zip.part3",
+      "size": 43230989,
+      "sha256": "8e1a1d5963eaf1d4edfaf7afb3ba874008e84f5ac1124e255b354460773aeb5e"
     }
   ]
 }
