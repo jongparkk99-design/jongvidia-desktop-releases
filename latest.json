@@ -1,25 +1,25 @@
 {
-  "version": "0.8.5",
-  "file": "JONGVIDIA-0.8.5-mac-arm64.zip",
-  "size": 137602829,
-  "sha256": "2805c814c6955e2df569f59325e9bd59f121d44be0d577cb29a729447c65bfd7",
-  "publishedAt": "2026-12-07T03:31:12.384Z",
-  "notes": "- [x] 경고 머스터드 → 피치, 위험 · 완료 · 정보를 Black Rose 와 같은 명도 · 채도 띠로 (OKLCH 설계, 표는 DESIGN_SYSTEM '상태 색')\n- [x] 상태마다 fg · bg · hover · line 토큰 파생 (다른 테마도 같은 공식으로 자동 파생)\n- [x] 핑크는 행동 · 선택만: '진행 중' 태그 · 상태 점은 라벤더, '예정' · 단계 태그는 무채\n- [x] 상태 색을 줄인 곳: 수정 개수 · 남은 수정 막대 · 일정 있는 날 점 · '필수' 표시 · 수정 요청 칩 숫자 → 기본 글자색\n- [x] 위험은 ⚠ 아이콘 + 글자 (오늘 할 일 메시지, 지난 마감)\n- [x] 하드코딩된 상태 색(배지 테두리 · 경고 띠 · 오류 줄 · 토스트) 을 토큰으로",
+  "version": "0.8.6",
+  "file": "JONGVIDIA-0.8.6-mac-arm64.zip",
+  "size": 137603319,
+  "sha256": "df31d1a644d8c4cfb2958fa6d7a59b183998b62ee3de23542c5568203c3c8345",
+  "publishedAt": "2026-12-07T10:24:46.446Z",
+  "notes": "- [x] 차수 버튼 줄 끝에 '+ N차 받기' (지금 마지막 차수 다음) → 받기 창이 그 차수로 열림\n- [x] 받기 창: 원문 붙여넣기 → 줄 단위로 나누기, 또는 '직접 쓰기'(Enter 로 다음 줄, '줄 추가'). 추가 버튼에 몇 차에 몇 건인지 표시\n- [x] 빠른 입력칸에 여러 줄을 붙여넣으면 지금 보는 차수로 받기 창이 열리고 바로 나눠 보여 줌\n- [x] 차수 버튼에 받은 날짜 · 반영 수 툴팁\n- [x] E2E: 2~6차를 직접 쓰기 · 붙여넣기로 받고 서버에 차수별로 올라가는지 확인",
   "parts": [
     {
-      "path": "releases/v0.8.5/JONGVIDIA-0.8.5-mac-arm64.zip.part1",
+      "path": "releases/v0.8.6/JONGVIDIA-0.8.6-mac-arm64.zip.part1",
       "size": 47185920,
-      "sha256": "e58121475b851f6d5cd941f826b7224982858deda6294c92ec89061d4d20f03e"
+      "sha256": "88ff71ba3e4dbe87a1772f7dee09767953813ffe2801679da6e786d894cb77e1"
     },
     {
-      "path": "releases/v0.8.5/JONGVIDIA-0.8.5-mac-arm64.zip.part2",
+      "path": "releases/v0.8.6/JONGVIDIA-0.8.6-mac-arm64.zip.part2",
       "size": 47185920,
-      "sha256": "182263f433ee2206369046f1f6512b0f9a67af2c43ef7a9ba331f34cb90cc534"
+      "sha256": "f899012683754b35320833907209fdeb48a378bc32d171bc5d2f26b0072c6013"
     },
     {
-      "path": "releases/v0.8.5/JONGVIDIA-0.8.5-mac-arm64.zip.part3",
-      "size": 43230989,
-      "sha256": "8e1a1d5963eaf1d4edfaf7afb3ba874008e84f5ac1124e255b354460773aeb5e"
+      "path": "releases/v0.8.6/JONGVIDIA-0.8.6-mac-arm64.zip.part3",
+      "size": 43231479,
+      "sha256": "48894ff78be094cf76d386adca680b046704c6c644d2b5317e299d77c17c0130"
     }
   ]
 }
