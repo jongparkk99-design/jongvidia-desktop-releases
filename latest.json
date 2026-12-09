@@ -1,25 +1,25 @@
 {
-  "version": "0.8.10",
-  "file": "JONGVIDIA-0.8.10-mac-arm64.zip",
-  "size": 138028171,
-  "sha256": "146a099f66784211d15b326d5b575607576c48cbeffb68312adbcb348c6d7d47",
-  "publishedAt": "2026-12-07T17:17:36.628Z",
-  "notes": "- [x] 메모 탭을 목록 + 본문으로: 왼쪽 목록은 제목(첫 줄)·미리보기 두 줄·날짜·첫 이미지 썸네일, 오른쪽은 본문(여러 줄, 0.8초 멈추면 저장)과 이미지\n- [x] 이미지 넣기: ⌘V 로 캡처 붙여넣기(본문에서 → 지금 메모, 아래 입력칸에서 → 새 메모), 파일 끌어 놓기, '+ 이미지' 버튼. PNG·JPG·GIF·WEBP, 25MB 까지\n- [x] 이미지 클릭 → 크게 보기, X 로 삭제. 메모를 지우면 그 메모의 이미지 파일도 지움\n- [x] 저장: 이미지는 이 Mac 에만(`<데이터 폴더>/notes`, `note_img` 테이블, migration 6, `jvm://note/`) — 서버(웹 데이터)에는 메모 글만 올라감\n- [x] 테스트: NoteImages 단위 테스트(형식·크기·경로 검사, 메모와 함께 삭제), E2E 로 붙여넣기 2장·새 메모·크게 보기·삭제·재시작 후 유지·서버에 이미지 정보가 안 올라가는지 확인",
+  "version": "0.8.11",
+  "file": "JONGVIDIA-0.8.11-mac-arm64.zip",
+  "size": 138028842,
+  "sha256": "c33ae0efa880e9463fe1d8e10d5114919be8e58864c860b074b43fc52cd09b2e",
+  "publishedAt": "2026-12-09T06:36:56.395Z",
+  "notes": "- [x] 항목마다 만든 날짜를 오른쪽에 표시(원래 저장되던 `c`), 마우스를 올리면 만든·완료 시각. 편집 창에 만든·고친·완료 날짜\n- [x] 빠른 입력칸에서 ⌘V 로 캡처 붙여넣기 → 쓰던 글(없으면 '캡처 피드백')로 새 항목 + 이미지. 다른 항목처럼 체크(요청 → 진행 중 → 완료)\n- [x] 편집 창: ⌘V 또는 '+ 이미지' 로 캡처 추가, 썸네일 클릭 → 크게 보기, X 로 삭제. 항목을 지우면 그 캡처도 지움\n- [x] 목록 행에 썸네일 최대 3장(+N)\n- [x] 저장: 메모 이미지와 같은 곳(이 Mac 에만, `note_img`, 주인 id = 수정 항목 id). 서버에는 글·상태만\n- [x] E2E: 날짜 표시, 캡처로 새 항목, 완료 체크, 편집 창 추가, 크게 보기, 재시작 후 유지, 서버에 이미지 정보 없음",
   "parts": [
     {
-      "path": "releases/v0.8.10/JONGVIDIA-0.8.10-mac-arm64.zip.part1",
+      "path": "releases/v0.8.11/JONGVIDIA-0.8.11-mac-arm64.zip.part1",
       "size": 47185920,
-      "sha256": "6f9a931b02f6c0084dfd2495577cc60d53d688f49288526650ec343b8e3ef4f1"
+      "sha256": "c0729aba397e3bd336421fe0e74c346f1107028e2a6c28bcea92d6b35bb9f2e8"
     },
     {
-      "path": "releases/v0.8.10/JONGVIDIA-0.8.10-mac-arm64.zip.part2",
+      "path": "releases/v0.8.11/JONGVIDIA-0.8.11-mac-arm64.zip.part2",
       "size": 47185920,
-      "sha256": "364eddfe9d2a208af2439e8d22b5a7e1ad6acaf90e350f4fb6e1cd291528f334"
+      "sha256": "55ec54df489d2fae2ea4954e1326f85f597be322122e427365b1e38d2385d234"
     },
     {
-      "path": "releases/v0.8.10/JONGVIDIA-0.8.10-mac-arm64.zip.part3",
-      "size": 43656331,
-      "sha256": "ccb5e417600954324622488ebdce9b51d684f3a05f926174b55a1759b918d652"
+      "path": "releases/v0.8.11/JONGVIDIA-0.8.11-mac-arm64.zip.part3",
+      "size": 43657002,
+      "sha256": "9da71cd89221a25bc963d5e4af14ee1258e4f8f11e99dd04f4c914e390bee186"
     }
   ]
 }
