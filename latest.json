@@ -1,30 +1,30 @@
 {
-  "version": "0.9.1",
-  "file": "JONGVIDIA-0.9.1-mac-arm64.zip",
-  "size": 145064188,
-  "sha256": "678469a6f16d97814b7738637177ab2eb9c7fbbab2ce84aa83fd0657213c9ab4",
-  "publishedAt": "2026-12-10T15:19:27.842Z",
-  "notes": "- [x] 회고 탭에서 캡처 이미지 ⌘V 붙여넣기 · 끌어놓기 · 파일 고르기 (메모·수정 요청과 같은 저장소, 이 Mac 에만). 회고가 없으면 붙여넣을 때 새로 만듦. 회고 삭제 시 이미지도 삭제\n- [x] **Claude 요약**: 회고 글 + 캡처 이미지 + 이전 형식 후기 + 이 프로젝트의 MEMORY 사건을 근거로 요약 · 잘된 점 · 아쉬운 점 · 개선 방법 · 다음 촬영 체크 (구조화 출력, MEMORY 설정의 키·모델·이미지 보내기·프로젝트 제외 그대로 따름)\n- [x] 누를 때만 호출, 예상 비용 표시, 결과는 이 Mac 에 캐시(다시 열어도 AI 안 부름), 글·이미지가 바뀌면 '오래됨' 표시\n- [x] 인용은 원문 대조(✓ / 원문에서 못 찾음 / 이미지에서 읽음)\n- [x] '본문에 넣기'를 눌러야 회고 글에 `## Claude 요약` 으로 들어감(이미 있으면 그 블록만 교체) → 웹앱 회고에도 보임. 복사 버튼\n- [x] 테스트: 단위(키 없음·내용 없음·제외 프로젝트·캐시·오래됨·이미지 끄기·본문 넣기) + E2E(붙여넣기 2장 → 요약 → 본문 넣기 → 재방문 시 AI 미호출)",
+  "version": "0.9.2",
+  "file": "JONGVIDIA-0.9.2-mac-arm64.zip",
+  "size": 145074751,
+  "sha256": "dd045562bd4025d5df9a99936413f5d8267f4363d07459a8270a2122cfc32135",
+  "publishedAt": "2026-12-10T15:55:41.819Z",
+  "notes": "- [x] 왼쪽 메뉴 '자료 › 인코더' (⌘7, 보기 메뉴). 모듈 레지스트리 `encode` (DELIVER 의 인코딩 범위를 여기로)\n- [x] 파일·폴더 끌어놓기 / 파일 추가(여러 개) / 폴더 추가(한 단계 아래까지) / MEDIA 우클릭 '인코더에 추가' → ffprobe 분석 후 '대기'\n- [x] 프리셋 13종: H.264 고화질 · 시사 1080p · 메신저 720p · 세로 9:16(가운데 자르기) · HEVC(hvc1) · ProRes Proxy/LT/422/HQ · MP3/AAC/WAV · GIF\n- [x] 해상도(원본보다 키우지 않음) · 음량 -14 LUFS(loudnorm) · 항목별 프리셋 변경 · 같은 파일로 출력 추가 · 대기 중 전체에 설정 적용\n- [x] 저장 위치: 원본 폴더 / 지정 폴더 / 프로젝트 작업 폴더(08_EXPORT/01_REVIEW 등)\n- [x] '인코딩 시작'을 눌러야 시작, 작업 큐 heavy 레인(한 번에 하나). 진행률·속도·남은 시간은 ffmpeg -progress 실제 값, 전체 진행률, 취소·모두 멈춤·다시 시도\n- [x] macOS VideoToolbox(H.264/HEVC) 사용, 실패하면 소프트웨어로 다시\n- [x] 원본은 읽기만: 새 이름(`_2`, `_3`…)·임시 파일 → 이름 바꾸기, 취소 시 임시 파일 삭제. 영상 없는 파일에 영상 프리셋은 이유와 함께 막음\n- [x] 대기열은 이 Mac 에 저장(migration 8 `enc_item`), 앱을 끄면 인코딩 중이던 항목은 '대기'로. 창을 안 보고 있으면 끝났을 때 macOS 알림\n- [x] 테스트: 단위(프리셋·크기·이름·인자·진행률 + 실제 FFmpeg 로 H.264/ProRes/MP3/GIF/AAC/WAV 인코딩, 같은 이름, 취소, 재시작, 원본 불변) + E2E(MEDIA → 인코더, 파일 추가, 항목별 프리셋, 출력 추가, 실제 인코딩, 지우기)\n- [ ] 구간(In/Out) 자르기, 자막 입히기, 감시 폴더 자동 인코딩 (다음)",
   "parts": [
     {
-      "path": "releases/v0.9.1/JONGVIDIA-0.9.1-mac-arm64.zip.part1",
+      "path": "releases/v0.9.2/JONGVIDIA-0.9.2-mac-arm64.zip.part1",
       "size": 47185920,
-      "sha256": "bc975f64092ff10d1c4a8d3a190470459074a11ce7cb0e21b338f4a05ed579b4"
+      "sha256": "921152cfd02288693cc4b54236ebebd8f9f0273bb50dadfdaaa2c038b07825fd"
     },
     {
-      "path": "releases/v0.9.1/JONGVIDIA-0.9.1-mac-arm64.zip.part2",
+      "path": "releases/v0.9.2/JONGVIDIA-0.9.2-mac-arm64.zip.part2",
       "size": 47185920,
-      "sha256": "52a576cc18ed771864de228ae91c7dc6018fd399827b036347bfb195d2862ce2"
+      "sha256": "c9c168c27a6f31ea970045a1704d5e752b79507a658508071a9e625ce9522240"
     },
     {
-      "path": "releases/v0.9.1/JONGVIDIA-0.9.1-mac-arm64.zip.part3",
+      "path": "releases/v0.9.2/JONGVIDIA-0.9.2-mac-arm64.zip.part3",
       "size": 47185920,
-      "sha256": "858201622438ddc52419ab659b4f8a4f3d1d9b8320a621e92526a0336a9e4ff7"
+      "sha256": "16446247077a99e4ed6c183c92dd031825f13525cf659da1d0583ecc76bcb080"
     },
     {
-      "path": "releases/v0.9.1/JONGVIDIA-0.9.1-mac-arm64.zip.part4",
-      "size": 3506428,
-      "sha256": "ac6f63a1bcbb9c4acad9b6a314af7084e9d7c9a3a4f30727fca6af0c16f8af8a"
+      "path": "releases/v0.9.2/JONGVIDIA-0.9.2-mac-arm64.zip.part4",
+      "size": 3516991,
+      "sha256": "d00ebfc6b2ac264cd424ebfa8c275ccde97fc0071153d8549f56d7bd6facd034"
     }
   ]
 }
