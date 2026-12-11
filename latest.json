@@ -1,30 +1,30 @@
 {
-  "version": "0.9.4",
-  "file": "JONGVIDIA-0.9.4-mac-arm64.zip",
-  "size": 145079242,
-  "sha256": "a642015732cf22359eefcfa9c9483a9f963f2233176c3f68438adfb875893fb1",
-  "publishedAt": "2026-12-11T09:08:46.457Z",
-  "notes": "- [x] 인코더 항목마다 ✂ 구간(In/Out): 미리보기(영상·오디오)에서 '지금 위치를 시작/끝으로'(I · O 키) 또는 시간 직접 입력(1:23 · 0:01:23.5 · 83)\n- [x] 다시 인코딩해서 정확한 프레임에서 자름 (`-ss` 입력 앞 + `-t`), 진행률·남은 시간은 자른 길이 기준. 이름에 구간 (`_00m12s-00m30s`)\n- [x] 틀린 구간(끝 ≤ 시작, 시작 > 길이)은 이유와 함께 막음. '같은 파일로 출력 하나 더'는 구간도 복사 → 한 파일에서 여러 구간 내보내기\n- [x] 대기열에 구간 저장 (migration 9 `enc_item.t_in/t_out`). 미리보기를 못 트는 형식(ProRes 등)은 시간 직접 입력\n- [x] 프로젝트 진행 상태 '무산': 정보 패널 칩 · 하단 '무산' 버튼 · 목록 필터. **웹앱 상태값은 늘리지 않음** — `status: 'done'` + `dropped: true` 로 저장(웹앱·MCP 에서는 끝난 프로젝트로 보임, 모르는 필드는 보존). 다른 상태로 바꾸면 `dropped` 삭제\n- [x] 테스트: 단위(시간 파싱·표시, 구간 계산·검사, 이름, 실제 FFmpeg 로 10~15.5초 자르기 = 5.5초, 틀린 구간 거절, 구간 복사·지우기, 무산 저장 형식) + E2E(미리보기에서 구간 지정 → 실제 인코딩 3초, 무산 → 서버에 done+dropped → 되돌리기)",
+  "version": "0.9.5",
+  "file": "JONGVIDIA-0.9.5-mac-arm64.zip",
+  "size": 145087012,
+  "sha256": "9180a2f8c1b5542052446af9ff9a3da8bce9be4bef5b5f3a1d3456dab10f0070",
+  "publishedAt": "2026-12-11T09:32:18.656Z",
+  "notes": "- [x] 왼쪽 메뉴 '분석 › 경쟁사 분석' (⌘9, 보기 메뉴). 모듈 레지스트리 `compete`\n- [x] 데이터 = 종비디아 웹앱 '창작자'(`creators`) 컬렉션 그대로 — 이미 동기화되던 데이터를 화면에 연결. 같은 필드(name · links · category · followers · oneLine · ratings · tier · win · lose · note · region · purpose)만 쓰고, 모르는 필드는 보존. 고치면 웹앱에도 반영\n- [x] 목록: 전체/국내/해외/미분류, 분류 · 티어 필터, 검색(이름·설명·분류·메모·링크·이기는/밀리는 부분), 정렬(분류별 티어순 · 이름순 · 평균 점수순 · 최근 수정순), 분류별 묶음, 점수 미니 차트, 미분류 빠른 국내/해외 지정, '모두 국내로 지정'(한글 이름)\n- [x] 요약: 전체 · 국내 · 해외 · 티어별 수, 8개 항목(영상미·DI·편집·연출·상업성·시그니처·규모·클라급) 평균과 최고점 경쟁사, '내가 밀리는 부분' 모아보기\n- [x] 자세히: 웹앱과 같은 편집(분류 · 새 분류, 팔로워, 티어, 지역, 구분, 한 줄 설명, 점수 1~5 — 같은 점수 다시 누르면 지움, 이기는/밀리는 부분, 메모, 링크 http(s)만), 연결된 레퍼런스(creatorIds + creatorNames 둘 다), 삭제 시 웹앱처럼 레퍼런스의 creatorIds 정리\n- [x] 비교: 2~6곳 체크 → 항목별 나란히, 최고점 강조, 평균, 이기는/밀리는 부분\n- [x] 테스트: 단위(새 항목 모양 = 웹앱, 지역 수, 범위 밖 점수 무시, 정렬, 묶음, 검색, 항목 통계, 레퍼런스 아이디·이름 연결, 링크 규칙) + E2E(가짜 서버의 창작자 → 요약 · 빠른 지역 지정 · 점수 매기기/지우기 · 레퍼런스 · 비교 · 추가/삭제가 서버에 반영, 모르는 필드 보존)",
   "parts": [
     {
-      "path": "releases/v0.9.4/JONGVIDIA-0.9.4-mac-arm64.zip.part1",
+      "path": "releases/v0.9.5/JONGVIDIA-0.9.5-mac-arm64.zip.part1",
       "size": 47185920,
-      "sha256": "9702047f3e8f67435e0c1cbf9ef071fd7c6ada5ac853b094b18fa8b4f58e6f74"
+      "sha256": "ae96a5ecb25f30ef8635b533be6905b1477f12809295606e76eba56a9fd39f20"
     },
     {
-      "path": "releases/v0.9.4/JONGVIDIA-0.9.4-mac-arm64.zip.part2",
+      "path": "releases/v0.9.5/JONGVIDIA-0.9.5-mac-arm64.zip.part2",
       "size": 47185920,
-      "sha256": "5d10d953475ac55097c69dc90a57241185c08a545bb047e64326ef4d7c8c0fef"
+      "sha256": "22f144b56dd8faaec618baf6791aefc0ae2348831a9d8bb887b8df83e43b468a"
     },
     {
-      "path": "releases/v0.9.4/JONGVIDIA-0.9.4-mac-arm64.zip.part3",
+      "path": "releases/v0.9.5/JONGVIDIA-0.9.5-mac-arm64.zip.part3",
       "size": 47185920,
-      "sha256": "34361a175c01937c9d722ef42fc7a9f938a8e7628fc67937e445b67c5b136993"
+      "sha256": "7a2bc4affe47b1a6bf77466451e084234cb3bfcc81d29b83ba662bcf847fe166"
     },
     {
-      "path": "releases/v0.9.4/JONGVIDIA-0.9.4-mac-arm64.zip.part4",
-      "size": 3521482,
-      "sha256": "bdc050a2918c522a401707ae13f8b173d38933d86fbe519628597eb2c02715c6"
+      "path": "releases/v0.9.5/JONGVIDIA-0.9.5-mac-arm64.zip.part4",
+      "size": 3529252,
+      "sha256": "48b3666e0bf6b0e0d3ece9834d0afa2d31fbe60130d248fe98bdae3e6775e68e"
     }
   ]
 }
