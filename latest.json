@@ -1,30 +1,30 @@
 {
-  "version": "0.11.2",
-  "file": "JONGVIDIA-0.11.2-mac-arm64.zip",
-  "size": 145708234,
-  "sha256": "dffa30bdc11002508e71447441c531a9fd988445a07e945c1cb7f55beabc2379",
-  "publishedAt": "2026-12-11T16:13:42.359Z",
-  "notes": "문제 컷 영상은 웹앱(claude.ai 아티팩트)의 비공개 저장소에 있어 데스크톱이 받을 수 없다(로그인 세션 필요). 사용자 결정(2026-12-11): 웹앱·서버는 건드리지 않고 **이 Mac 의 원본 파일을 연결해 재생**한다.\n- 문제 컷 상세를 열면 같은 파일 이름의 원본을 이 Mac 에서 찾는다. 찾는 곳은 미디어에서 둘러본 폴더(카탈로그)와 그 문제 컷 프로젝트의 작업 폴더다.\n- 카메라 파일 이름(C0012.MP4 등)은 카드마다 겹치므로, 웹앱에 기록된 크기와 같은 파일이 딱 하나일 때만 자동으로 연결한다. 그 밖에는 후보(크기·위치 표시)에서 고르거나 '원본 직접 고르기'로 연결한다.\n- 연결된 파일은 상세 패널에서 바로 재생된다. 재생이 안 되면(파일이 옮겨짐, 외장 드라이브 빠짐, ProRes 같은 코덱) 이유 후보를 보여 주고 '기본 앱으로 열기'를 제공한다. 목록에는 연결 표시(▶)가 붙는다.\n- 연결은 로컬 컬렉션 `cliplinks` 에만 저장된다(동기화 안 함). 웹앱의 문제 컷 기록(`clips`)은 바꾸지 않는다.\n- 원본이 이 Mac 에 없으면 재생할 수 없다(웹앱 저장소 영상을 받아 오는 방식은 쓰지 않음).\n- 테스트: 단위(이름 찾기 — 카탈로그·프로젝트 폴더, 없는 파일 제외, 이름만 비교, 같은 크기 우선). E2E(후보 없음 → 직접 고르기 → 앱 안 재생 → 목록 표시 → 서버에 연결 정보 없음 → 연결 해제).",
+  "version": "0.11.3",
+  "file": "JONGVIDIA-0.11.3-mac-arm64.zip",
+  "size": 145708487,
+  "sha256": "499f87b7104fbb491da6da0fca4f1eb05b8eb18892f13c8fff27f79d6b3caf0f",
+  "publishedAt": "2026-12-11T16:45:54.160Z",
+  "notes": "- 메모 탭 아래 입력칸에 여러 줄 글을 붙여넣으면 줄마다 메모가 따로 만들어지던 문제를 고쳤다. 이제 붙여넣은 글 전체가 줄바꿈 그대로 메모 하나가 된다.\n- 메모 본문 칸이 14줄에서 멈추던 것을 없앴다. 긴 글도 내용만큼 늘어나 전부 보이고, 오른쪽 패널이 스크롤된다.\n- 테스트: E2E 에서 여러 줄 붙여넣기 → 메모 1개 · 원문 그대로 · 본문 칸 안쪽 스크롤 없음, 서버 저장 내용까지 확인.",
   "parts": [
     {
-      "path": "releases/v0.11.2/JONGVIDIA-0.11.2-mac-arm64.zip.part1",
+      "path": "releases/v0.11.3/JONGVIDIA-0.11.3-mac-arm64.zip.part1",
       "size": 47185920,
-      "sha256": "0a62f38f7ef959f28c6b357c744eb08e97ab7a29d99638a3753f0730e43be2ba"
+      "sha256": "579f418624b77a26f0884e9f366b66bf792515c77afad01ca67a4d4e6115db04"
     },
     {
-      "path": "releases/v0.11.2/JONGVIDIA-0.11.2-mac-arm64.zip.part2",
+      "path": "releases/v0.11.3/JONGVIDIA-0.11.3-mac-arm64.zip.part2",
       "size": 47185920,
-      "sha256": "afc3d9c08eb8dbea171b9e1d70b34b14661a74484b6386069272230ad7330fb7"
+      "sha256": "33254c0367ea76de42963da6dba79545be3ba2edeb61b2da9283c5e42421d09a"
     },
     {
-      "path": "releases/v0.11.2/JONGVIDIA-0.11.2-mac-arm64.zip.part3",
+      "path": "releases/v0.11.3/JONGVIDIA-0.11.3-mac-arm64.zip.part3",
       "size": 47185920,
-      "sha256": "c3cfe69c6151a39592430ae463623a19362d7761eaf80082dd23d75298be9ed5"
+      "sha256": "063189e209bd8fa9d2dab7ed70ceaf50230eb362003e6e73f3c98b61a51dd4ab"
     },
     {
-      "path": "releases/v0.11.2/JONGVIDIA-0.11.2-mac-arm64.zip.part4",
-      "size": 4150474,
-      "sha256": "dce6ca87a4c9fde1fa4cd64bd71d35135d3a62956254b955cd217210a1f86d21"
+      "path": "releases/v0.11.3/JONGVIDIA-0.11.3-mac-arm64.zip.part4",
+      "size": 4150727,
+      "sha256": "4ffbfc37b4b936f9ba56e8e0e3f2082584dd32c82e16cdfc8ee82c9c12855ccf"
     }
   ]
 }
