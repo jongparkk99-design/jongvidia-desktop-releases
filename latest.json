@@ -1,30 +1,30 @@
 {
-  "version": "0.9.10",
-  "file": "JONGVIDIA-0.9.10-mac-arm64.zip",
-  "size": 145250918,
-  "sha256": "ef18ef6cb2f7aa4fede449df5bbb9ed9980f6649d5212a785c1dd6dcbb680d9b",
-  "publishedAt": "2026-12-11T10:39:22.973Z",
-  "notes": "- 3D 캐릭터는 위쪽 능력치 화면에만. 아래로 스크롤하면 함께 올라가고, '나라는 제작자' 심층 분석은 전체 폭을 씀.\n- 캐릭터가 화면 밖이면 그리지 않음 (IntersectionObserver).\n- 테스트: 단위 37/37, E2E 통과.",
+  "version": "0.9.11",
+  "file": "JONGVIDIA-0.9.11-mac-arm64.zip",
+  "size": 145253891,
+  "sha256": "3b556b88ba7fce614cf0fe8e85d4050dde9aac3fd76dc027d915f8faf6563290",
+  "publishedAt": "2026-12-11T10:53:32.876Z",
+  "notes": "- '나라는 제작자'에 경쟁사 대비 내 위치 섹션 (`shared/insight.ts position()`):\n  - 경쟁사 분석과 같은 8개 항목(영상미·DI·편집·연출·상업성·시그니처·규모·클라급, 1~5)으로 나를 직접 매김. 내 점수는 이 컴퓨터에만 저장(`jv:pf:vsMe`) — 웹 creators 에 '나'를 추가하지 않음(E2E 로 creators 그대로 확인).\n  - 비교 대상: 전체/국내/해외 + 분류 선택.\n  - 내 평균, 순위(내가 매긴 항목만으로 경쟁사도 같은 항목 평균 — 공정 비교), 티어로 본 위치(S/A/B 티어 평균과 비교), 바로 위 경쟁사.\n  - 항목별 막대: 나 · 경쟁사 평균 · 최고(누구인지), 평균과 차이. 평균보다 0.5 이상 강한/약한 항목.\n  - 경쟁사 분석에 적어 둔 '내가 이기는/밀리는 부분' 모아보기.\n- 테스트: 단위 38/38, E2E 통과.",
   "parts": [
     {
-      "path": "releases/v0.9.10/JONGVIDIA-0.9.10-mac-arm64.zip.part1",
+      "path": "releases/v0.9.11/JONGVIDIA-0.9.11-mac-arm64.zip.part1",
       "size": 47185920,
-      "sha256": "e8f17c2a7f610dc7e4860be88e7a362b28f318a93eb62f94af617579eedccafb"
+      "sha256": "1c3e652834f4234a638146211341e37bc070c530ed014c48237abbeb7f57f7b1"
     },
     {
-      "path": "releases/v0.9.10/JONGVIDIA-0.9.10-mac-arm64.zip.part2",
+      "path": "releases/v0.9.11/JONGVIDIA-0.9.11-mac-arm64.zip.part2",
       "size": 47185920,
-      "sha256": "502b7608d9289bae86dc7c0d9df0e9494692f59f3b2d6ffdf5852f324194c72a"
+      "sha256": "6b62271acc354bfcee291ec4c6f77e42cba59220d40ecefd7dd45d7e191b5d60"
     },
     {
-      "path": "releases/v0.9.10/JONGVIDIA-0.9.10-mac-arm64.zip.part3",
+      "path": "releases/v0.9.11/JONGVIDIA-0.9.11-mac-arm64.zip.part3",
       "size": 47185920,
-      "sha256": "6992e126da9a3f823d19de37e27f249aa55fa17fa059cf02c300b63df1ca1359"
+      "sha256": "33c4a06c7196564c4ebfb056d7fe071acb1dfcecfcb07499eae6693ccdbfc6ca"
     },
     {
-      "path": "releases/v0.9.10/JONGVIDIA-0.9.10-mac-arm64.zip.part4",
-      "size": 3693158,
-      "sha256": "28c21bc618b60924b7e4c0cce70efb21f56bf93fe614317a5498ededf0050f1f"
+      "path": "releases/v0.9.11/JONGVIDIA-0.9.11-mac-arm64.zip.part4",
+      "size": 3696131,
+      "sha256": "59b4e765719d9546f6780aeadc5f2fbd62ee45e8e4ee0b12415314cb5d885f72"
     }
   ]
 }
