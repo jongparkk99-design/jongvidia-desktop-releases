@@ -1,30 +1,30 @@
 {
-  "version": "0.9.3",
-  "file": "JONGVIDIA-0.9.3-mac-arm64.zip",
-  "size": 145076563,
-  "sha256": "8cb96c8b56789454d0c4cff5ad0c5011dd09cf08be1805480256c8967a9e9e58",
-  "publishedAt": "2026-12-11T08:50:03.051Z",
-  "notes": "- [x] MEMORY 의 Claude AI 정리(유료 API)를 기본 꺼짐으로. 설정 `aiEnabled` → `ai` (예전에 저장된 `aiEnabled: true` 는 무시 → 업데이트 후에도 꺼짐)\n- [x] 꺼짐이면 '기록함': 빠른 기록 저장 · 프로젝트에 붙이기 · 감시 폴더 · 원본 보기 · **단어 찾기**(`mem:searchCaptures`, 맞은 단어 수 → 최신순, 몇 번째 줄인지 + 강조)\n- [x] 꺼짐이면 숨김: 사건 · 사람 탭, 질문(AI 답), 분석 · 원본만 버튼, 비용 표시, 오늘 힌트, 회고 Claude 요약 카드, 의미 검색(임베딩 내려받기) 카드\n- [x] 프로젝트 카드는 꺼짐이면 그 프로젝트로 모은 기록 목록(누르면 원본)\n- [x] 다시 켜기: 기억 › 설정 › 'Claude AI 정리' 켜기 (끄기도 같은 곳). 켜면 쌓인 기록 분석을 시작\n- [x] 설정의 쓰이지 않던 'API 키 · 인증 정보' 칸 제거 (저장된 값은 지우지 않음, 백엔드 그대로)\n- [x] 테스트: 단위(기본 꺼짐 → API 호출 0, 단어 찾기 · 프로젝트 범위 · 줄 번호, 회고 요약 거절, 옛 설정 무시) + E2E(꺼짐 화면, 빠른 기록 → 프로젝트 카드 → 원본 → 찾기, 호출 0, 켜기)",
+  "version": "0.9.4",
+  "file": "JONGVIDIA-0.9.4-mac-arm64.zip",
+  "size": 145079242,
+  "sha256": "a642015732cf22359eefcfa9c9483a9f963f2233176c3f68438adfb875893fb1",
+  "publishedAt": "2026-12-11T09:08:46.457Z",
+  "notes": "- [x] 인코더 항목마다 ✂ 구간(In/Out): 미리보기(영상·오디오)에서 '지금 위치를 시작/끝으로'(I · O 키) 또는 시간 직접 입력(1:23 · 0:01:23.5 · 83)\n- [x] 다시 인코딩해서 정확한 프레임에서 자름 (`-ss` 입력 앞 + `-t`), 진행률·남은 시간은 자른 길이 기준. 이름에 구간 (`_00m12s-00m30s`)\n- [x] 틀린 구간(끝 ≤ 시작, 시작 > 길이)은 이유와 함께 막음. '같은 파일로 출력 하나 더'는 구간도 복사 → 한 파일에서 여러 구간 내보내기\n- [x] 대기열에 구간 저장 (migration 9 `enc_item.t_in/t_out`). 미리보기를 못 트는 형식(ProRes 등)은 시간 직접 입력\n- [x] 프로젝트 진행 상태 '무산': 정보 패널 칩 · 하단 '무산' 버튼 · 목록 필터. **웹앱 상태값은 늘리지 않음** — `status: 'done'` + `dropped: true` 로 저장(웹앱·MCP 에서는 끝난 프로젝트로 보임, 모르는 필드는 보존). 다른 상태로 바꾸면 `dropped` 삭제\n- [x] 테스트: 단위(시간 파싱·표시, 구간 계산·검사, 이름, 실제 FFmpeg 로 10~15.5초 자르기 = 5.5초, 틀린 구간 거절, 구간 복사·지우기, 무산 저장 형식) + E2E(미리보기에서 구간 지정 → 실제 인코딩 3초, 무산 → 서버에 done+dropped → 되돌리기)",
   "parts": [
     {
-      "path": "releases/v0.9.3/JONGVIDIA-0.9.3-mac-arm64.zip.part1",
+      "path": "releases/v0.9.4/JONGVIDIA-0.9.4-mac-arm64.zip.part1",
       "size": 47185920,
-      "sha256": "7b56259d9004e649e789249f9f39b98c053c4090a097983909abcda532a0ebcc"
+      "sha256": "9702047f3e8f67435e0c1cbf9ef071fd7c6ada5ac853b094b18fa8b4f58e6f74"
     },
     {
-      "path": "releases/v0.9.3/JONGVIDIA-0.9.3-mac-arm64.zip.part2",
+      "path": "releases/v0.9.4/JONGVIDIA-0.9.4-mac-arm64.zip.part2",
       "size": 47185920,
-      "sha256": "503c3a0d83d0f288a2cb4f2d73e97c2090ef60dd46fd4638e0e09b150bc41aad"
+      "sha256": "5d10d953475ac55097c69dc90a57241185c08a545bb047e64326ef4d7c8c0fef"
     },
     {
-      "path": "releases/v0.9.3/JONGVIDIA-0.9.3-mac-arm64.zip.part3",
+      "path": "releases/v0.9.4/JONGVIDIA-0.9.4-mac-arm64.zip.part3",
       "size": 47185920,
-      "sha256": "19fc4352dc5ab2ce64d7d1948b6f8a7c4fc83377b402b50ecf969d5664d257e3"
+      "sha256": "34361a175c01937c9d722ef42fc7a9f938a8e7628fc67937e445b67c5b136993"
     },
     {
-      "path": "releases/v0.9.3/JONGVIDIA-0.9.3-mac-arm64.zip.part4",
-      "size": 3518803,
-      "sha256": "43c0cfa9da34825fae00699b24b457468f7dcf151654c47d261c2e1147e0e188"
+      "path": "releases/v0.9.4/JONGVIDIA-0.9.4-mac-arm64.zip.part4",
+      "size": 3521482,
+      "sha256": "bdc050a2918c522a401707ae13f8b173d38933d86fbe519628597eb2c02715c6"
     }
   ]
 }
