@@ -1,30 +1,30 @@
 {
-  "version": "0.9.8",
-  "file": "JONGVIDIA-0.9.8-mac-arm64.zip",
-  "size": 145246944,
-  "sha256": "7560a89dedf5f8fdaa6b2fd249c5e3945ae5a6a63a3ec0b8783beb8a873270d1",
-  "publishedAt": "2026-12-11T10:21:39.401Z",
-  "notes": "- 스포츠 게임 선수 능력치 화면처럼: 어두운 무대 배경, 위 탭(능력치 / 보유 장비), 큰 이름 + 평균 배지(등급 색, 평가한 분야 수 막대).\n- 왼쪽 '분석' 칸: 평균·가장 강한/약한 분야, 최근 변화(이전 → 지금), 요즘 약점(최근 90일 문제 컷 최다 유형). 모두 기록된 값으로만 만든 문장 (`profileAnalysis`, 추측 없음).\n- 가운데: 현장 역량 / 후반·연출 역량 — 큰 숫자 + ▲▼ 변화 + 등급 색 막대, 누르면 1~10 고르기. 아래 '기록'(완료한 촬영 · 학습 완료 문서 · 문제 컷 분석 · 보유 장비).\n- 오른쪽: 위에서 조명이 떨어지는 무대 위 로우폴리 캐릭터(전신이 보이게 카메라 거리 조정).\n- 보유 장비는 별도 탭으로.\n- 테스트: 단위 36/36(분석 문장), E2E 통과.",
+  "version": "0.9.9",
+  "file": "JONGVIDIA-0.9.9-mac-arm64.zip",
+  "size": 145250977,
+  "sha256": "755b4e7b2eee649f5f31f7059b42f43919f4bd3e05859939b18e2d0ed6ad00ea",
+  "publishedAt": "2026-12-11T10:33:19.431Z",
+  "notes": "- 점수 고르기 칸 · 기록 줄을 위 역량 칸과 양 끝이 맞게 정렬 (E2E 에서 좌우 끝 1px 이내 확인).\n- 아래로 스크롤하면 '나라는 제작자' 심층 분석 (`shared/insight.ts`, 기록된 것만 계산 · 없으면 없다고 표시):\n  - 작업 이력: 전체/완료/진행/예정/무산, 클라이언트 수 · 다시 맡긴 곳(%), 최근 12개월 막대, 작업 유형 · 맡은 업무 · 재의뢰 클라이언트 순위.\n  - 비즈니스: 금액 적힌 완료 프로젝트 기준 총 매출 · 순수익 · 평균 단가 · 시간당 순수익, 올해 vs 작년, 가장 큰 프로젝트.\n  - 현장: 컷리스트 완료율, 문제/성공 컷, 현장 기록 종류, 자주 챙긴 장비, 반복되는 문제 컷, 실패 컷 원인 태그, 주로 쓰는 바디 · 픽처 프로파일.\n  - 후반·클라이언트: 프로젝트당 수정 요청, 평균 차수, 처리율, 최종까지 버전 수, 요청 종류.\n  - 취향: 레퍼런스의 장르 · 프레임 · 조명 · 색감 · 태그 · 많이 참고한 창작자.\n  - 성장: 분야별 처음 점수 → 지금, 점수 변화 그래프.\n  - 회고에서 배운 것: 회고 태그, '다음엔 이렇게'(review.fix · 회고 action) 최근 6개.\n- 3D 캐릭터는 스크롤해도 오른쪽에 고정.\n- 테스트: 단위 37/37, E2E 통과.",
   "parts": [
     {
-      "path": "releases/v0.9.8/JONGVIDIA-0.9.8-mac-arm64.zip.part1",
+      "path": "releases/v0.9.9/JONGVIDIA-0.9.9-mac-arm64.zip.part1",
       "size": 47185920,
-      "sha256": "29eb7656ecf23ebe88abef28f2f65c0ec0466c1061423453e642ada8dba58b3e"
+      "sha256": "9241fc795f7f3ac14d2fa0ef1710695709e37f22bfcfc5675c28ad31b0427fa3"
     },
     {
-      "path": "releases/v0.9.8/JONGVIDIA-0.9.8-mac-arm64.zip.part2",
+      "path": "releases/v0.9.9/JONGVIDIA-0.9.9-mac-arm64.zip.part2",
       "size": 47185920,
-      "sha256": "ecfa7940ed88f3dc2d7b2b72784a52696e102c8cf50f0949dd6c64813b6190b3"
+      "sha256": "328b68f58020dbea0f8b17fe0b89a94e7fdf533b3ea9ba4ee80a367779405565"
     },
     {
-      "path": "releases/v0.9.8/JONGVIDIA-0.9.8-mac-arm64.zip.part3",
+      "path": "releases/v0.9.9/JONGVIDIA-0.9.9-mac-arm64.zip.part3",
       "size": 47185920,
-      "sha256": "9f2bc30c31389a893ff2329e071d823bf6b3b1892e58885cad2e4d10ae789216"
+      "sha256": "ebd1d183248b9730b860961ea2d74ac78c2a39e09856463d3a40b8bbfd9d40f9"
     },
     {
-      "path": "releases/v0.9.8/JONGVIDIA-0.9.8-mac-arm64.zip.part4",
-      "size": 3689184,
-      "sha256": "8c9bc4f4abb93f00af4b903bdce6d7bdb6cb4f13e75b894a546d2eebb301a0fe"
+      "path": "releases/v0.9.9/JONGVIDIA-0.9.9-mac-arm64.zip.part4",
+      "size": 3693217,
+      "sha256": "90bce9a79d24a707d125cc8ea5ad68713598e7581c59d26e57facdbb5b28f863"
     }
   ]
 }
