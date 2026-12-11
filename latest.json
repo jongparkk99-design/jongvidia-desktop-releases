@@ -1,30 +1,30 @@
 {
-  "version": "0.9.7",
-  "file": "JONGVIDIA-0.9.7-mac-arm64.zip",
-  "size": 145245322,
-  "sha256": "ad35aa1bd381e96815ed77d3b6f7ec5d47d6a8351f29dc0cba96e97962aa2dd6",
-  "publishedAt": "2026-12-11T10:07:06.210Z",
-  "notes": "- 가로로 길게 펼쳐져 읽기 어렵던 프로필을 게임 선수 능력치 카드처럼 정리했어요: 이름 · 평균(색으로 등급) · 통계 한 줄 · 역량 2열(현장: 촬영·조명·음향 / 후반·연출: 편집·색보정·연출).\n- 점수 칸은 등급 색(8~10 초록, 6~7 연두, 4~5 주황, 1~3 빨강, 미평가 회색)이고, 지난번과 다르면 '이전 점수 ▶ 지금 점수'로 보여요. 분야를 누르면 아래에 1~10 고르기가 열려요. 데이터와 저장 규칙은 v0.9.6과 같아요(웹앱 skills).\n- 오른쪽에 카메라를 든 로우폴리 3D 캐릭터(three.js, 코드로 만든 도형 — 외부 모델 파일 없음). 드래그로 돌리기, 숨 쉬듯 움직임(동작 줄이기 설정이면 멈춤), 화면이 안 보이면 그리지 않음, WebGL 이 안 되면 안내만 표시.\n- 꾸미기: 피부·머리·상의·바지·신발 색 (이 컴퓨터에만 저장, 신발 기본값은 테마 색).\n- 의존성 추가: three (MIT, 무료, 앱에 번들).\n- 테스트: 단위 35/35, E2E 통과(새 카드 선택자 · 3D 또는 안내 표시 · 꾸미기 열기).",
+  "version": "0.9.8",
+  "file": "JONGVIDIA-0.9.8-mac-arm64.zip",
+  "size": 145246944,
+  "sha256": "7560a89dedf5f8fdaa6b2fd249c5e3945ae5a6a63a3ec0b8783beb8a873270d1",
+  "publishedAt": "2026-12-11T10:21:39.401Z",
+  "notes": "- 스포츠 게임 선수 능력치 화면처럼: 어두운 무대 배경, 위 탭(능력치 / 보유 장비), 큰 이름 + 평균 배지(등급 색, 평가한 분야 수 막대).\n- 왼쪽 '분석' 칸: 평균·가장 강한/약한 분야, 최근 변화(이전 → 지금), 요즘 약점(최근 90일 문제 컷 최다 유형). 모두 기록된 값으로만 만든 문장 (`profileAnalysis`, 추측 없음).\n- 가운데: 현장 역량 / 후반·연출 역량 — 큰 숫자 + ▲▼ 변화 + 등급 색 막대, 누르면 1~10 고르기. 아래 '기록'(완료한 촬영 · 학습 완료 문서 · 문제 컷 분석 · 보유 장비).\n- 오른쪽: 위에서 조명이 떨어지는 무대 위 로우폴리 캐릭터(전신이 보이게 카메라 거리 조정).\n- 보유 장비는 별도 탭으로.\n- 테스트: 단위 36/36(분석 문장), E2E 통과.",
   "parts": [
     {
-      "path": "releases/v0.9.7/JONGVIDIA-0.9.7-mac-arm64.zip.part1",
+      "path": "releases/v0.9.8/JONGVIDIA-0.9.8-mac-arm64.zip.part1",
       "size": 47185920,
-      "sha256": "35e3df01efa4cc6e74d2a9151a20add117934dee44a62f88154c933e17414070"
+      "sha256": "29eb7656ecf23ebe88abef28f2f65c0ec0466c1061423453e642ada8dba58b3e"
     },
     {
-      "path": "releases/v0.9.7/JONGVIDIA-0.9.7-mac-arm64.zip.part2",
+      "path": "releases/v0.9.8/JONGVIDIA-0.9.8-mac-arm64.zip.part2",
       "size": 47185920,
-      "sha256": "eca10b4f4c4c4e4c75478802ea36b1f891e08ae2e6b12aa5141c9ad398a0089f"
+      "sha256": "ecfa7940ed88f3dc2d7b2b72784a52696e102c8cf50f0949dd6c64813b6190b3"
     },
     {
-      "path": "releases/v0.9.7/JONGVIDIA-0.9.7-mac-arm64.zip.part3",
+      "path": "releases/v0.9.8/JONGVIDIA-0.9.8-mac-arm64.zip.part3",
       "size": 47185920,
-      "sha256": "a1026e1ba10fe865612f811655aaabafc8e0b2bc0c1a2a05f16750db09d3311d"
+      "sha256": "9f2bc30c31389a893ff2329e071d823bf6b3b1892e58885cad2e4d10ae789216"
     },
     {
-      "path": "releases/v0.9.7/JONGVIDIA-0.9.7-mac-arm64.zip.part4",
-      "size": 3687562,
-      "sha256": "fc8e843a920634a821fc4236c70aabc5e57c8b9f6df27348170d3dbe631615ce"
+      "path": "releases/v0.9.8/JONGVIDIA-0.9.8-mac-arm64.zip.part4",
+      "size": 3689184,
+      "sha256": "8c9bc4f4abb93f00af4b903bdce6d7bdb6cb4f13e75b894a546d2eebb301a0fe"
     }
   ]
 }
