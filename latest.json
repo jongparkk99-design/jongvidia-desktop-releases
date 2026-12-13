@@ -1,30 +1,30 @@
 {
-  "version": "0.18.2",
-  "file": "JONGVIDIA-0.18.2-mac-arm64.zip",
-  "size": 146089635,
-  "sha256": "e4b14064ded3631bbbb23875499dd2cbaa1304cbbf7bb6f7040f1cb8bd528b41",
-  "publishedAt": "2026-12-13T15:59:15.451Z",
-  "notes": "- 탭 바(개요·작업·수정 요청…)를 단계 카드 아래에서 **프로젝트 이름 줄 오른쪽 바로 아래**로 옮김. 탭은 내용 폭만큼, 오른쪽 정렬. 다른 탭에서는 작은 단계 표시가 탭 바 왼쪽에. E2E 전체 통과.",
+  "version": "0.18.3",
+  "file": "JONGVIDIA-0.18.3-mac-arm64.zip",
+  "size": 146091446,
+  "sha256": "7f2e488379a19f6d321383fddd150845cab100ca679bf5e953bc9c10eb3873a4",
+  "publishedAt": "2026-12-13T16:22:46.419Z",
+  "notes": "- 프로젝트 탭 바를 **왼쪽 정렬**. 탭을 바꿀 때 머리줄이 작아지던 것(slim)과 굵기 변화로 탭 폭이 바뀌던 것, 작은 단계 표시가 탭 앞에 끼어들던 것을 없애 위치·크기가 그대로 유지된다 (단계 표시는 탭 뒤로).\n- **레퍼런스 › 모션그래픽** 탭: 영상(mp4·mov·m4v·webm·mkv)과 이미지(png·jpg·gif·webp)를 버튼이나 끌어다 놓기로 여러 개 한 번에 올린다. 앱 폴더(refvid)에 사본, 영상은 길이·해상도·포스터, 이미지는 크기. 제목·태그·메모·즐겨찾기, 전체/영상/이미지 필터, 태그 모음, 영상은 반복 재생.\n- 데이터: 새 로컬 컬렉션 `motion` (LOCAL_KEYS) — **이 Mac 에만**. 웹앱 레퍼런스에는 이 분류가 없어 동기화하지 않는다(웹앱 데이터 변경 없음, DB 스키마 변경 없음).\n- 테스트: E2E(영상+이미지 동시 올리기, 이미지 원본 표시, 태그, 필터, 재생, 서버로 안 감, 삭제 시 사본 정리).\n- **업데이트 알림**: 실행할 때 + 3시간마다(설정에서 끌 수 있음) 새 버전을 확인해, 새 버전이면 버전마다 한 번 알림함(종)에 안 읽음 알림. 알림 안에서 바로 **지금 받기 → 받는 중 % → 설치하고 다시 시작** (설정 화면에 갈 필요 없음). 설치가 끝나 그 버전 이상이 되면 지난 알림으로 접힘. 읽음 상태는 이 Mac localStorage 만.\n- 테스트: 단위(`mergeUpdate` — 최신이면 없음, 버전마다 한 번, 새 버전은 새 알림, 설치 후 접힘), E2E(가짜 릴리스 서버 `JV_TEST_UPDATE_BASE` → 알림 → 알림에서 받기 → SHA-256·앱 버전 확인 → 설치 버튼, 설정 화면 안 감).",
   "parts": [
     {
-      "path": "releases/v0.18.2/JONGVIDIA-0.18.2-mac-arm64.zip.part1",
+      "path": "releases/v0.18.3/JONGVIDIA-0.18.3-mac-arm64.zip.part1",
       "size": 47185920,
-      "sha256": "8fcc3f938306a94a0ed8fb71737bf0f5e30a688ee0a5149f9a27cfabd90a4d34"
+      "sha256": "c3f0013f27eb9997f37abb627416a44b715b6fb86a7e1ba795989cae3e772995"
     },
     {
-      "path": "releases/v0.18.2/JONGVIDIA-0.18.2-mac-arm64.zip.part2",
+      "path": "releases/v0.18.3/JONGVIDIA-0.18.3-mac-arm64.zip.part2",
       "size": 47185920,
-      "sha256": "12f5b310760095097eee8b0779ba28486c8bc37bfe4ae8b527b155e05fcd5bb1"
+      "sha256": "8f9d7945e3320af07906c9fadbbc54d817e432eadce241bce61408e2a3ce4616"
     },
     {
-      "path": "releases/v0.18.2/JONGVIDIA-0.18.2-mac-arm64.zip.part3",
+      "path": "releases/v0.18.3/JONGVIDIA-0.18.3-mac-arm64.zip.part3",
       "size": 47185920,
-      "sha256": "5058d2925ad26ac5ab6388a997196a5223f65664ab8185eef3a15a72e43bcb7d"
+      "sha256": "805c7517298c2b7174eacb33f57859c9589a184ad70ebddfef24f8521dba3b03"
     },
     {
-      "path": "releases/v0.18.2/JONGVIDIA-0.18.2-mac-arm64.zip.part4",
-      "size": 4531875,
-      "sha256": "a22710d523acf1e6d612d381abf17819212adeb78296943d654fbe12fe2e8440"
+      "path": "releases/v0.18.3/JONGVIDIA-0.18.3-mac-arm64.zip.part4",
+      "size": 4533686,
+      "sha256": "b00fee28ced042353f4bcb645386e6063dfd590cecab2e034fe256fa0fc771ea"
     }
   ]
 }
