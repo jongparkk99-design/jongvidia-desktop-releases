@@ -1,30 +1,30 @@
 {
-  "version": "0.18.1",
-  "file": "JONGVIDIA-0.18.1-mac-arm64.zip",
-  "size": 146089561,
-  "sha256": "e062c72384fe2a23cc71c55acfef072159d7c747cb2b6c1ffd243a21dcbc85e4",
-  "publishedAt": "2026-12-13T15:54:20.894Z",
-  "notes": "- 앱 아이콘을 캔버스 시안 10종 중 **7번 조리개**(블랙 유리 바탕 + 라임 조리개 날 6장)로 교체. `build/icon.svg` → `build/icon.png`(1024, 투명 모서리).\n- 예전 핑크 J 아이콘과 시안 10종은 `build/icon-drafts/`(0-pink-j-v0.18.*, neon-*.svg)에 보관. 데이터 변경 없음.",
+  "version": "0.18.2",
+  "file": "JONGVIDIA-0.18.2-mac-arm64.zip",
+  "size": 146089635,
+  "sha256": "e4b14064ded3631bbbb23875499dd2cbaa1304cbbf7bb6f7040f1cb8bd528b41",
+  "publishedAt": "2026-12-13T15:59:15.451Z",
+  "notes": "- 탭 바(개요·작업·수정 요청…)를 단계 카드 아래에서 **프로젝트 이름 줄 오른쪽 바로 아래**로 옮김. 탭은 내용 폭만큼, 오른쪽 정렬. 다른 탭에서는 작은 단계 표시가 탭 바 왼쪽에. E2E 전체 통과.",
   "parts": [
     {
-      "path": "releases/v0.18.1/JONGVIDIA-0.18.1-mac-arm64.zip.part1",
+      "path": "releases/v0.18.2/JONGVIDIA-0.18.2-mac-arm64.zip.part1",
       "size": 47185920,
-      "sha256": "9e4acf1023139dcb5e840d24ad578d49ddea1d5f9166da0e44302f956c2fdb93"
+      "sha256": "8fcc3f938306a94a0ed8fb71737bf0f5e30a688ee0a5149f9a27cfabd90a4d34"
     },
     {
-      "path": "releases/v0.18.1/JONGVIDIA-0.18.1-mac-arm64.zip.part2",
+      "path": "releases/v0.18.2/JONGVIDIA-0.18.2-mac-arm64.zip.part2",
       "size": 47185920,
-      "sha256": "17e099c25a53b7be3336466e8510f21ce37d7250b8d0df266677ac361ce06c0f"
+      "sha256": "12f5b310760095097eee8b0779ba28486c8bc37bfe4ae8b527b155e05fcd5bb1"
     },
     {
-      "path": "releases/v0.18.1/JONGVIDIA-0.18.1-mac-arm64.zip.part3",
+      "path": "releases/v0.18.2/JONGVIDIA-0.18.2-mac-arm64.zip.part3",
       "size": 47185920,
-      "sha256": "2cf34e62e772e061c80a27e6440409724fa2a36350d9c84dd6a12e00520fd0b1"
+      "sha256": "5058d2925ad26ac5ab6388a997196a5223f65664ab8185eef3a15a72e43bcb7d"
     },
     {
-      "path": "releases/v0.18.1/JONGVIDIA-0.18.1-mac-arm64.zip.part4",
-      "size": 4531801,
-      "sha256": "a86d5e66a316a6a47e22d9aa333dcf3ebe2263492aa3a384c983f251ff6e4ed8"
+      "path": "releases/v0.18.2/JONGVIDIA-0.18.2-mac-arm64.zip.part4",
+      "size": 4531875,
+      "sha256": "a22710d523acf1e6d612d381abf17819212adeb78296943d654fbe12fe2e8440"
     }
   ]
 }
