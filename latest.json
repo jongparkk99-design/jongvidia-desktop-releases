@@ -1,30 +1,30 @@
 {
-  "version": "0.21.1",
-  "file": "JONGVIDIA-0.21.1-mac-arm64.zip",
-  "size": 146134975,
-  "sha256": "d9b45182833bbffce383f9f22dc7e7198e4caed7c72cfcd5b7c705b239c78639",
-  "publishedAt": "2026-12-15T10:24:05.335Z",
-  "notes": "- 원인: 실행할 때 한 번 + 3시간마다만 확인 → 앱을 켜 둔 채로 있으면 새 버전 알림이 최대 3시간(잠자기 시간은 빼고) 늦음\n- 이제: 실행할 때 · 30분마다 · 앱으로 돌아올 때(10분 지났으면) · 잠자기에서 깰 때 · 알림함 종을 열 때(1분 지났으면) 확인. 확인 오류면 1분 뒤 다시. 받는 중·설치 준비됨일 땐 확인 안 함\n- 테스트: unit(다시 확인 시점), E2E 업데이트 알림 흐름 통과",
+  "version": "0.21.2",
+  "file": "JONGVIDIA-0.21.2-mac-arm64.zip",
+  "size": 146135060,
+  "sha256": "2500fb13e44dcc21694fdffa09cc616c8a324a271a91122662ea0fabd9ae511b",
+  "publishedAt": "2026-12-15T10:42:04.532Z",
+  "notes": "- 설정 '자동으로 확인' 문구를 새 확인 시점(실행 · 30분 · 알림함 열 때 · 앱으로 돌아올 때)으로\n- E2E: '업데이트 확인'을 누르지 않고 종만 열어도 새 버전 알림이 열린 알림함에 뜨는지 확인",
   "parts": [
     {
-      "path": "releases/v0.21.1/JONGVIDIA-0.21.1-mac-arm64.zip.part1",
+      "path": "releases/v0.21.2/JONGVIDIA-0.21.2-mac-arm64.zip.part1",
       "size": 47185920,
-      "sha256": "68cbdde77b4f719c070f10f064e6107df008593f7b99198f231497f1767561c0"
+      "sha256": "f3f962bee69e3b52986a4e25a2375bfddaae0bc7ae2fbb01db10228960aa844c"
     },
     {
-      "path": "releases/v0.21.1/JONGVIDIA-0.21.1-mac-arm64.zip.part2",
+      "path": "releases/v0.21.2/JONGVIDIA-0.21.2-mac-arm64.zip.part2",
       "size": 47185920,
-      "sha256": "c8215ed5105409ce50a66b0acf2ed14b303bbe551cc6e24e10794f3d5ceb6eeb"
+      "sha256": "73efae24c7f45548dbc7d07900fd1b0771b667a4debe0c2423278dba96a95d3f"
     },
     {
-      "path": "releases/v0.21.1/JONGVIDIA-0.21.1-mac-arm64.zip.part3",
+      "path": "releases/v0.21.2/JONGVIDIA-0.21.2-mac-arm64.zip.part3",
       "size": 47185920,
-      "sha256": "8fb25e6b66e20e031d079ea12b6c1c5f684976db9cf0a887a6dda1599611015d"
+      "sha256": "2772326766a520009051f87ccd0af9f5e634dda080fa12f9dbb8a0b645266a24"
     },
     {
-      "path": "releases/v0.21.1/JONGVIDIA-0.21.1-mac-arm64.zip.part4",
-      "size": 4577215,
-      "sha256": "1cfce5ddc162e70a5fb772b9225ea019ed061f771e78160b9866b9601c85b76f"
+      "path": "releases/v0.21.2/JONGVIDIA-0.21.2-mac-arm64.zip.part4",
+      "size": 4577300,
+      "sha256": "741884e8859185f1b222e0ac8c16d4d6a18d4d4283f24dcf88998419027163a8"
     }
   ]
 }
