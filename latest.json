@@ -1,30 +1,30 @@
 {
-  "version": "0.20.0",
-  "file": "JONGVIDIA-0.20.0-mac-arm64.zip",
-  "size": 146122626,
-  "sha256": "72f167205da050c239709798196fca32a9e63fe0e6ab63edee5f324eeafe0581",
-  "publishedAt": "2026-12-14T23:43:56.823Z",
-  "notes": "- 목록 기본 보기 = 표: 티어 · 이름 + 한 줄 설명 · 팔로워 · 역량 8항목 미니 막대 · 평균 · 링크 (카드 보기는 토글로 유지)\n- 상세 드로어 = 읽기 화면이 기본: 누구인지(이니셜·이름·티어·한 줄 설명·분류/지역/구분/팔로워 칩·링크) → 역량 레이더 → 차이가 큰 항목 → 벤치마킹 포인트 → 강점·약점·메모·작품\n- '편집'을 누르면 폼(기본 → 역량 점수 → 나와 비교·메모 → 링크 → 삭제). 바꾸면 바로 저장되므로 버튼은 '완료' 하나. 새로 추가한 경쟁사는 바로 편집 모드\n- 내 점수: 같은 8항목으로 나를 매겨 레이더에 점선으로 겹침 + 차이(나 − 경쟁사) 상위 3개. 컬렉션 `myscore` (LOCAL_KEYS, 이 Mac 에만 · 서버/웹앱으로 보내지 않음). creators 데이터 모양은 그대로\n- 테스트: unit(gaps/radarPoints/local only) · E2E(표 보기, 읽기 화면 입력칸 없음, 내 점수 겹침·차이, myscore 미동기화, 편집 → 서버 반영, 추가 → 편집 모드)",
+  "version": "0.21.0",
+  "file": "JONGVIDIA-0.21.0-mac-arm64.zip",
+  "size": 146136334,
+  "sha256": "24e8c6c0d79a008964b86224b9aba536b8cbc5fa870da10b812167a7b1d614d8",
+  "publishedAt": "2026-12-15T10:06:00.955Z",
+  "notes": "- 화면: 왼쪽 썸네일 갤러리(제목·길이·캡처 수를 썸네일 위에) · 오른쪽 큰 플레이어. 필터는 검색 + 구분 + '필터' 버튼(장르·프레임·조명·창작자) + ★ + 내 영상. 둥근 패널 · 알약 버튼 디자인\n- 플레이어(이 Mac 영상): 재생 속도 0.25/0.5/1/1.5/2배, 한 프레임 앞/뒤(‹ › · ← → · , .), Shift+← → 1초, 스페이스 재생, 타임코드(분:초.프레임). fps 는 영상에서 읽음(예전 기록은 처음 열 때 읽어 저장)\n- 프레임 캡처(C): 지금 시간의 프레임을 FFmpeg 로 원본 해상도 PNG 로 저장 → 진행 막대에 표시, 누르면 그 시간으로. 프레임 분석: 3분할/중앙 안내선, 이미지에서 뽑은 대표 색 5개(median cut, 눌러서 복사), 직접 고르는 태그(프레임·샷·렌즈·조명·색감·구도·움직임 — 자동 판별 아님), 메모, 파일로 저장\n- 콘택트 시트: 2초/5초 간격 또는 장면이 바뀔 때(FFmpeg scene 0.3), 최대 60장, 누르면 그 시간으로, 6열 한 장 이미지로 저장. 영상을 바꾸거나 빼면 시트도 지움\n- 저장: 컬렉션 `refframes` · `refsheets` (LOCAL_KEYS, 이 Mac 에만). 레퍼런스를 지우면(웹앱에서 지워져도) 캡처·시트 파일도 정리. 웹앱 레퍼런스 데이터 모양은 그대로\n- 못 하는 것: 웹앱에만 있는 영상 · 링크만 있는 영상은 재생/캡처 불가 → 다운로드 탭에서 받아 '레퍼런스로' 보내면 가능\n- 테스트: unit 67/67(색 뽑기·타임코드·실제 FFmpeg 캡처/시트/한 장 이미지·경로 거부), E2E 통과(속도·프레임 이동·C 캡처·태그·메모·저장·시트·서버로 안 감)",
   "parts": [
     {
-      "path": "releases/v0.20.0/JONGVIDIA-0.20.0-mac-arm64.zip.part1",
+      "path": "releases/v0.21.0/JONGVIDIA-0.21.0-mac-arm64.zip.part1",
       "size": 47185920,
-      "sha256": "d4d064cbaa4f389fac7ef1f494f751d085724d7995b9ba8e27da3a96fe6f9903"
+      "sha256": "43a2448ab2443df09dfe02b25dc499b7058eb23739ebe302a1ae62dd14f7e75f"
     },
     {
-      "path": "releases/v0.20.0/JONGVIDIA-0.20.0-mac-arm64.zip.part2",
+      "path": "releases/v0.21.0/JONGVIDIA-0.21.0-mac-arm64.zip.part2",
       "size": 47185920,
-      "sha256": "04d62aa9b562433c8183580c928500b3bf1b809ac9014d9b22f89a1123850ce6"
+      "sha256": "4693d5c1f7667c93d80903e9a2249223f673702e6eaa17cafc00fa5b7ade6350"
     },
     {
-      "path": "releases/v0.20.0/JONGVIDIA-0.20.0-mac-arm64.zip.part3",
+      "path": "releases/v0.21.0/JONGVIDIA-0.21.0-mac-arm64.zip.part3",
       "size": 47185920,
-      "sha256": "4339c0765ce8aab0ddd3c3a5cc0c3edf6f6dfd1a422bbee58654f178c1e554e2"
+      "sha256": "76983d0589e6a7907ed0a049e1adb926393c976e4f9ba594cbe4325ed5123958"
     },
     {
-      "path": "releases/v0.20.0/JONGVIDIA-0.20.0-mac-arm64.zip.part4",
-      "size": 4564866,
-      "sha256": "04f28fc07bbc22efb1c4e8886175c25960019f55d0fbeddf9ee4eb2e5972defc"
+      "path": "releases/v0.21.0/JONGVIDIA-0.21.0-mac-arm64.zip.part4",
+      "size": 4578574,
+      "sha256": "72764af295460eb71a868848cb0bf4ef35585eed4d936bb3900e9956b9c00aa4"
     }
   ]
 }
