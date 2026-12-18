@@ -1,30 +1,30 @@
 {
-  "version": "0.21.3",
-  "file": "JONGVIDIA-0.21.3-mac-arm64.zip",
-  "size": 146135373,
-  "sha256": "b6b24ad0739fe84c8ecfa25d3d35000a0b673670aeaa73b592071589d302a828",
-  "publishedAt": "2026-12-18T09:38:33.724Z",
-  "notes": "- 원인: yt-dlp 2025.11 부터 유튜브는 JavaScript 런타임이 있어야 영상 데이터를 받을 수 있음. yt-dlp 는 기본으로 deno 만 찾는데 대부분의 Mac 엔 없음 → 정보·썸네일은 읽혀도 받기에서 403\n- 이제: 앱 안의 Node(Electron, ELECTRON_RUN_AS_NODE)를 `--js-runtimes node:<앱>` 으로 알려 줌. deno 가 있으면 yt-dlp 가 deno 를 먼저 씀. --js-runtimes 를 모르는 옛 yt-dlp(2025.11.12 전)엔 넣지 않음 → 이때는 'yt-dlp 업데이트' 안내\n- 403 안내 문구: '사이트가 받기를 막았어요 — yt-dlp 업데이트 후 다시'\n- 테스트: unit(버전 판별, 실제 yt-dlp 가 모든 실행에서 런타임을 받고 정상 다운로드), E2E 통과. 실제 유튜브는 이 개발 환경에서 접속이 막혀 확인 못 함",
+  "version": "0.21.4",
+  "file": "JONGVIDIA-0.21.4-mac-arm64.zip",
+  "size": 146136258,
+  "sha256": "0f9fba7ea5deecfdf36dcf55212be77b08d66339900dac29b72230e1e0131233",
+  "publishedAt": "2026-12-18T15:29:22.134Z",
+  "notes": "- 플레이어 바에 스피커 버튼(음소거) + 볼륨 슬라이더. 단축키 M(음소거) · ↑↓(10%씩)\n- 볼륨·음소거 상태는 이 Mac 에 기억 (다른 영상·재실행에도 유지, 동기화 안 함)\n- 테스트: E2E 에서 슬라이더 → video.volume, M 음소거/해제, ↑↓, 저장값 확인",
   "parts": [
     {
-      "path": "releases/v0.21.3/JONGVIDIA-0.21.3-mac-arm64.zip.part1",
+      "path": "releases/v0.21.4/JONGVIDIA-0.21.4-mac-arm64.zip.part1",
       "size": 47185920,
-      "sha256": "a4c3f8ccf0a647fd653c5a59ae7c668b74a6a7f7a4269aa2074fe1c19cfaf11e"
+      "sha256": "cdfd74e0b7a10f4f68bb1b8c4fc0fd196c4c14864b09a034d464aa0251482477"
     },
     {
-      "path": "releases/v0.21.3/JONGVIDIA-0.21.3-mac-arm64.zip.part2",
+      "path": "releases/v0.21.4/JONGVIDIA-0.21.4-mac-arm64.zip.part2",
       "size": 47185920,
-      "sha256": "cb91136a73c94e216da2621da462fafbe07893ada5961635d6ac6cecbbfed363"
+      "sha256": "46e4b92cde0ff2f43bcf3a5c0b37c86b2be12ead46db2e5f923019c508c8da1e"
     },
     {
-      "path": "releases/v0.21.3/JONGVIDIA-0.21.3-mac-arm64.zip.part3",
+      "path": "releases/v0.21.4/JONGVIDIA-0.21.4-mac-arm64.zip.part3",
       "size": 47185920,
-      "sha256": "aea2bdcd28c64d81888f9624253b7cce8aa1e31df274e8d31de241ff8cb181b7"
+      "sha256": "9d5ebdfd959b31bdb9ebc879d963758a4d893336d55baa263e7f6c262adcea76"
     },
     {
-      "path": "releases/v0.21.3/JONGVIDIA-0.21.3-mac-arm64.zip.part4",
-      "size": 4577613,
-      "sha256": "69fa20cac0fd572d268f538177a1486f93936482ac2a2deac84fb805f7946617"
+      "path": "releases/v0.21.4/JONGVIDIA-0.21.4-mac-arm64.zip.part4",
+      "size": 4578498,
+      "sha256": "fb3f7527574a8b27b0c3f361478bfa04ce33cf5c617c5e6ade74a2f8ab5af504"
     }
   ]
 }
