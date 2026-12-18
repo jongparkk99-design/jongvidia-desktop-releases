@@ -1,30 +1,30 @@
 {
-  "version": "0.21.2",
-  "file": "JONGVIDIA-0.21.2-mac-arm64.zip",
-  "size": 146135060,
-  "sha256": "2500fb13e44dcc21694fdffa09cc616c8a324a271a91122662ea0fabd9ae511b",
-  "publishedAt": "2026-12-15T10:42:04.532Z",
-  "notes": "- 설정 '자동으로 확인' 문구를 새 확인 시점(실행 · 30분 · 알림함 열 때 · 앱으로 돌아올 때)으로\n- E2E: '업데이트 확인'을 누르지 않고 종만 열어도 새 버전 알림이 열린 알림함에 뜨는지 확인",
+  "version": "0.21.3",
+  "file": "JONGVIDIA-0.21.3-mac-arm64.zip",
+  "size": 146135373,
+  "sha256": "b6b24ad0739fe84c8ecfa25d3d35000a0b673670aeaa73b592071589d302a828",
+  "publishedAt": "2026-12-18T09:38:33.724Z",
+  "notes": "- 원인: yt-dlp 2025.11 부터 유튜브는 JavaScript 런타임이 있어야 영상 데이터를 받을 수 있음. yt-dlp 는 기본으로 deno 만 찾는데 대부분의 Mac 엔 없음 → 정보·썸네일은 읽혀도 받기에서 403\n- 이제: 앱 안의 Node(Electron, ELECTRON_RUN_AS_NODE)를 `--js-runtimes node:<앱>` 으로 알려 줌. deno 가 있으면 yt-dlp 가 deno 를 먼저 씀. --js-runtimes 를 모르는 옛 yt-dlp(2025.11.12 전)엔 넣지 않음 → 이때는 'yt-dlp 업데이트' 안내\n- 403 안내 문구: '사이트가 받기를 막았어요 — yt-dlp 업데이트 후 다시'\n- 테스트: unit(버전 판별, 실제 yt-dlp 가 모든 실행에서 런타임을 받고 정상 다운로드), E2E 통과. 실제 유튜브는 이 개발 환경에서 접속이 막혀 확인 못 함",
   "parts": [
     {
-      "path": "releases/v0.21.2/JONGVIDIA-0.21.2-mac-arm64.zip.part1",
+      "path": "releases/v0.21.3/JONGVIDIA-0.21.3-mac-arm64.zip.part1",
       "size": 47185920,
-      "sha256": "f3f962bee69e3b52986a4e25a2375bfddaae0bc7ae2fbb01db10228960aa844c"
+      "sha256": "a4c3f8ccf0a647fd653c5a59ae7c668b74a6a7f7a4269aa2074fe1c19cfaf11e"
     },
     {
-      "path": "releases/v0.21.2/JONGVIDIA-0.21.2-mac-arm64.zip.part2",
+      "path": "releases/v0.21.3/JONGVIDIA-0.21.3-mac-arm64.zip.part2",
       "size": 47185920,
-      "sha256": "73efae24c7f45548dbc7d07900fd1b0771b667a4debe0c2423278dba96a95d3f"
+      "sha256": "cb91136a73c94e216da2621da462fafbe07893ada5961635d6ac6cecbbfed363"
     },
     {
-      "path": "releases/v0.21.2/JONGVIDIA-0.21.2-mac-arm64.zip.part3",
+      "path": "releases/v0.21.3/JONGVIDIA-0.21.3-mac-arm64.zip.part3",
       "size": 47185920,
-      "sha256": "2772326766a520009051f87ccd0af9f5e634dda080fa12f9dbb8a0b645266a24"
+      "sha256": "aea2bdcd28c64d81888f9624253b7cce8aa1e31df274e8d31de241ff8cb181b7"
     },
     {
-      "path": "releases/v0.21.2/JONGVIDIA-0.21.2-mac-arm64.zip.part4",
-      "size": 4577300,
-      "sha256": "741884e8859185f1b222e0ac8c16d4d6a18d4d4283f24dcf88998419027163a8"
+      "path": "releases/v0.21.3/JONGVIDIA-0.21.3-mac-arm64.zip.part4",
+      "size": 4577613,
+      "sha256": "69fa20cac0fd572d268f538177a1486f93936482ac2a2deac84fb805f7946617"
     }
   ]
 }
